@@ -1,0 +1,596 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2376" height="1442" viewBox="0 0 2376 1442" font-family="Georgia, 'Times New Roman', serif">
+<rect width="2376" height="1442" fill="#15120e"/>
+<text x="24" y="44" fill="#c9a14a" font-size="26" letter-spacing="1">Imperial Research</text><text x="24" y="70" fill="#9b927f" font-size="13">40 technologies. Orange: the building it is researched at. Green: the item, labelled with what it affects. Hover any tile for its details.</text>
+<rect x="8" y="352" width="2360" height="200" rx="8" fill="#1d1914"/>
+<circle cx="75.0" cy="432.0" r="26" fill="#1d1914" stroke="#c9a14a" stroke-width="2.5"/>
+<text x="75.0" y="440.0" text-anchor="middle" fill="#c9a14a" font-size="20" font-weight="bold">I</text>
+<text x="75.0" y="480.0" text-anchor="middle" fill="#9b927f" font-size="12" letter-spacing="1">DISCOVERY</text>
+<rect x="8" y="560" width="2360" height="200" rx="8" fill="#221d16"/>
+<circle cx="75.0" cy="640.0" r="26" fill="#1d1914" stroke="#c9a14a" stroke-width="2.5"/>
+<text x="75.0" y="648.0" text-anchor="middle" fill="#c9a14a" font-size="20" font-weight="bold">II</text>
+<text x="75.0" y="688.0" text-anchor="middle" fill="#9b927f" font-size="12" letter-spacing="1">COLONIAL</text>
+<rect x="8" y="768" width="2360" height="200" rx="8" fill="#1d1914"/>
+<circle cx="75.0" cy="848.0" r="26" fill="#1d1914" stroke="#c9a14a" stroke-width="2.5"/>
+<text x="75.0" y="856.0" text-anchor="middle" fill="#c9a14a" font-size="20" font-weight="bold">III</text>
+<text x="75.0" y="896.0" text-anchor="middle" fill="#9b927f" font-size="12" letter-spacing="1">FORTRESS</text>
+<rect x="8" y="976" width="2360" height="200" rx="8" fill="#221d16"/>
+<circle cx="75.0" cy="1056.0" r="26" fill="#1d1914" stroke="#c9a14a" stroke-width="2.5"/>
+<text x="75.0" y="1064.0" text-anchor="middle" fill="#c9a14a" font-size="20" font-weight="bold">IV</text>
+<text x="75.0" y="1104.0" text-anchor="middle" fill="#9b927f" font-size="12" letter-spacing="1">INDUSTRIAL</text>
+<rect x="8" y="1184" width="2360" height="200" rx="8" fill="#1d1914"/>
+<circle cx="75.0" cy="1264.0" r="26" fill="#1d1914" stroke="#c9a14a" stroke-width="2.5"/>
+<text x="75.0" y="1272.0" text-anchor="middle" fill="#c9a14a" font-size="20" font-weight="bold">V</text>
+<text x="75.0" y="1312.0" text-anchor="middle" fill="#9b927f" font-size="12" letter-spacing="1">IMPERIAL</text>
+<path d="M295.0,252.0 V309.5 H236.0 V367.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M295.0,252.0 V309.5 H354.0 V367.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M236.0,922.0 V956.5 H236.0 V991.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M504.0,252.0 V413.5 H504.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M654.0,252.0 V309.5 H654.0 V367.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M654.0,506.0 V644.5 H654.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M804.0,252.0 V309.5 H804.0 V367.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M804.0,506.0 V540.5 H804.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M954.0,252.0 V309.5 H954.0 V367.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M954.0,506.0 V644.5 H954.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1104.0,252.0 V309.5 H1104.0 V367.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1104.0,506.0 V540.5 H1104.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1104.0,714.0 V748.5 H1104.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1104.0,922.0 V956.5 H1104.0 V991.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1104.0,1130.0 V1164.5 H1104.0 V1199.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1254.0,252.0 V309.5 H1254.0 V367.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1254.0,506.0 V540.5 H1254.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1254.0,714.0 V748.5 H1254.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1254.0,922.0 V1060.5 H1254.0 V1199.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1554.0,252.0 V309.5 H1554.0 V367.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1554.0,506.0 V540.5 H1554.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1554.0,714.0 V748.5 H1554.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1554.0,922.0 V956.5 H1554.0 V991.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1854.0,252.0 V413.5 H1854.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1854.0,714.0 V748.5 H1854.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1854.0,922.0 V956.5 H1854.0 V991.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M2213.0,252.0 V413.5 H2154.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M2213.0,252.0 V413.5 H2272.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M2154.0,714.0 V748.5 H2154.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M2272.0,714.0 V748.5 H2272.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1704.0,252.0 V413.5 H1704.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1704.0,714.0 V748.5 H1704.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1704.0,922.0 V956.5 H1704.0 V991.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1404.0,252.0 V413.5 H1404.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1404.0,714.0 V748.5 H1404.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M1404.0,922.0 V956.5 H1404.0 V991.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M2004.0,252.0 V413.5 H2004.0 V575.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M2004.0,714.0 V748.5 H2004.0 V783.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<path d="M2004.0,922.0 V956.5 H2004.0 V991.0" fill="none" stroke="#c9a14a" stroke-width="2"/>
+<g><title>Town Center</title><rect x="243.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="295.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Town Center</text></g>
+<g><title>House</title><rect x="452.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="504.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">House</text></g>
+<g><title>Mill</title><rect x="602.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="654.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Mill</text></g>
+<g><title>Lumber Camp</title><rect x="752.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="804.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Lumber Camp</text></g>
+<g><title>Mining Camp</title><rect x="902.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="954.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Mining Camp</text></g>
+<g><title>Barracks</title><rect x="1052.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="1104.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Barracks</text></g>
+<g><title>Stable</title><rect x="1202.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="1254.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Stable</text></g>
+<g><title>Academy</title><rect x="1352.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="1404.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Academy</text></g>
+<g><title>Archery Range</title><rect x="1502.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="1554.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Archery Range</text></g>
+<g><title>Market</title><rect x="1652.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="1704.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Market</text></g>
+<g><title>Siege Workshop</title><rect x="1802.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="1854.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Siege</text><text x="1854.0" y="213" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Workshop</text></g>
+<g><title>Temple</title><rect x="1952.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="2004.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Temple</text></g>
+<g><title>Watch Tower</title><rect x="2161.0" y="120" width="104" height="132" rx="10" fill="#b4531f" stroke="#f0a062" stroke-width="2"/><text x="2213.0" y="198" text-anchor="middle" fill="#f0e8d5" font-size="13" font-weight="bold">Watch Tower</text></g>
+<g><title>Wheelbarrow
+Age I  ·  40s  ·  Food 175  Wood 50
+Researched at: Town Center
+Affects: Villagers
+all resources gather +10%
+Requires: Town Center Lv 1</title>
+<rect x="184" y="368" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="192" y="374" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="194" y="376" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M14 28 H50 L44 42 H20 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><circle cx="34" cy="48" r="6" fill="none" stroke="#ecd9a6" stroke-width="3"/><path d="M20 42 L13 52 M50 28 L58 22" stroke="#ecd9a6" stroke-width="3" fill="none"/></svg>
+<text x="236.0" y="482" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Wheelbarrow</text>
+<text x="236.0" y="512" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">VILLAGERS</text>
+</g>
+<g><title>Loom
+Age I  ·  25s  ·  Gold 50
+Researched at: Town Center
+Affects: Villagers
+Villager HP +15
+Requires: Town Center Lv 1</title>
+<rect x="302" y="368" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="310" y="374" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="312" y="376" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><rect x="14" y="14" width="36" height="38" fill="none" stroke="#ecd9a6" stroke-width="3"/><path d="M22 14 V52 M32 14 V52 M42 14 V52" stroke="#ecd9a6" stroke-width="2"/><path d="M14 26 H50 M14 38 H50" stroke="#e5c158" stroke-width="3"/></svg>
+<text x="354.0" y="482" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Loom</text>
+<text x="354.0" y="512" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">VILLAGERS</text>
+</g>
+<g><title>Corvee Labor
+Age III  ·  45s  ·  Food 150  Wood 150  Stone 50
+Researched at: Town Center
+Affects: Villagers
+build speed +25%
+Requires: Town Center Lv 3</title>
+<rect x="184" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="192" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="194" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><rect x="14" y="16" width="30" height="11" rx="2" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><rect x="28" y="26" width="7" height="28" fill="#ecd9a6"/><rect x="20" y="50" width="22" height="4" fill="#ecd9a6"/></svg>
+<text x="236.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Corvee Labor</text>
+<text x="236.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">VILLAGERS</text>
+</g>
+<g><title>Imperial Census
+Age IV  ·  55s  ·  Food 200  Wood 100  Gold 180
+Researched at: Town Center
+Affects: Town Center
+population +10
+Requires: Town Center Lv 4, research prerequisite</title>
+<rect x="184" y="992" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="192" y="998" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="194" y="1000" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><rect x="16" y="18" width="32" height="30" rx="3" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><ellipse cx="32" cy="18" rx="16" ry="4" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><ellipse cx="32" cy="48" rx="16" ry="4" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M22 28 H42 M22 36 H42 M22 42 H36" stroke="#3a2a16" stroke-width="2"/></svg>
+<text x="236.0" y="1106" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Imperial</text>
+<text x="236.0" y="1119" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Census</text>
+<text x="236.0" y="1136" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">TOWN CENTER</text>
+</g>
+<g><title>Census
+Age II  ·  30s  ·  Food 100  Wood 100
+Researched at: House
+Affects: House
+population +2
+Requires: House Lv 1</title>
+<rect x="452" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="460" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="462" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M12 32 L32 16 L52 32 V52 H12 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><rect x="28" y="40" width="8" height="12" fill="#3a2a16"/><circle cx="20" cy="26" r="0" fill="#3a2a16"/><circle cx="32" cy="42" r="0" fill="#3a2a16"/></svg>
+<text x="504.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Census</text>
+<text x="504.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">HOUSE</text>
+</g>
+<g><title>Irrigation
+Age I  ·  30s  ·  Food 50  Wood 75
+Researched at: Mill
+Affects: Farm
+Food gather +15%
+Requires: Mill Lv 1</title>
+<rect x="602" y="368" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="610" y="374" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="612" y="376" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M8 26 Q16 20 24 26 T40 26 T56 26" fill="none" stroke="#5fb88a" stroke-width="4"/><path d="M8 38 Q16 32 24 38 T40 38 T56 38" fill="none" stroke="#5fb88a" stroke-width="4"/><path d="M8 50 Q16 44 24 50 T40 50 T56 50" fill="none" stroke="#5fb88a" stroke-width="4"/></svg>
+<text x="654.0" y="482" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Irrigation</text>
+<text x="654.0" y="512" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">FARM</text>
+</g>
+<g><title>Crop Rotation
+Age III  ·  45s  ·  Food 150  Wood 150  Stone 50
+Researched at: Mill
+Affects: Farm
+Food gather +15%
+Requires: Mill Lv 2, research prerequisite</title>
+<rect x="602" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="610" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="612" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M16 40 A18 18 0 0 1 46 22" fill="none" stroke="#ecd9a6" stroke-width="5"/><path d="M46 14 L52 24 L40 24 Z" fill="#ecd9a6"/><path d="M48 44 A18 18 0 0 1 18 42" fill="none" stroke="#e5c158" stroke-width="5"/><path d="M18 50 L12 40 L24 40 Z" fill="#e5c158"/></svg>
+<text x="654.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Crop Rotation</text>
+<text x="654.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">FARM</text>
+</g>
+<g><title>Sharpened Axes
+Age I  ·  30s  ·  Food 100  Wood 50
+Researched at: Lumber Camp
+Affects: Lumber Camp
+Wood gather +15%
+Requires: Lumber Camp Lv 1</title>
+<rect x="752" y="368" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="760" y="374" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="762" y="376" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M40 52 L28 18" stroke="#ecd9a6" stroke-width="5"/><path d="M18 20 L34 12 L44 28 L28 34 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M30 16 L40 26" stroke="#e5c158" stroke-width="2"/></svg>
+<text x="804.0" y="482" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Sharpened</text>
+<text x="804.0" y="495" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Axes</text>
+<text x="804.0" y="512" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">LUMBER CAMP</text>
+</g>
+<g><title>Bow Saw
+Age II  ·  40s  ·  Food 150  Wood 100
+Researched at: Lumber Camp
+Affects: Lumber Camp
+Wood gather +15%
+Requires: Lumber Camp Lv 2, research prerequisite</title>
+<rect x="752" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="760" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="762" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M12 18 H52 L40 30 H24 Z" fill="none" stroke="#ecd9a6" stroke-width="4" stroke-linejoin="round"/><path d="M14 38 L18 32 L22 38 L26 32 L30 38 L34 32 L38 38 L42 32 L46 38 L50 32" fill="none" stroke="#e5c158" stroke-width="2.5"/><path d="M30 30 V32 M34 30 V32" stroke="#ecd9a6" stroke-width="2"/></svg>
+<text x="804.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Bow Saw</text>
+<text x="804.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">LUMBER CAMP</text>
+</g>
+<g><title>Iron Picks
+Age I  ·  35s  ·  Food 100  Wood 75
+Researched at: Mining Camp
+Affects: Mining Camp
+Stone gather +15%
+Gold gather +15%
+Requires: Mining Camp Lv 1</title>
+<rect x="902" y="368" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="910" y="374" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="912" y="376" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M8 26 Q32 6 56 26 L50 30 Q32 18 14 30 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M32 24 V56" stroke="#ecd9a6" stroke-width="5"/></svg>
+<text x="954.0" y="482" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Iron Picks</text>
+<text x="954.0" y="512" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">MINING CAMP</text>
+</g>
+<g><title>Shaft Mining
+Age III  ·  50s  ·  Food 200  Wood 150  Stone 50
+Researched at: Mining Camp
+Affects: Mining Camp
+Stone gather +15%
+Gold gather +15%
+Requires: Mining Camp Lv 2, research prerequisite</title>
+<rect x="902" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="910" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="912" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M8 26 Q24 10 40 26 L36 30 Q24 20 12 30 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M24 24 V54" stroke="#ecd9a6" stroke-width="4"/><circle cx="48" cy="44" r="8" fill="#e5c158" stroke="#3a2a16" stroke-width="2"/></svg>
+<text x="954.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Shaft Mining</text>
+<text x="954.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">MINING CAMP</text>
+</g>
+<g><title>Spear Drill
+Age I  ·  30s  ·  Food 100  Wood 50  Gold 25
+Researched at: Barracks
+Affects: Infantry
+Infantry +25% vs cavalry
+Requires: Barracks Lv 1</title>
+<rect x="1052" y="368" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1060" y="374" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1062" y="376" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M12 52 L46 18" stroke="#ecd9a6" stroke-width="4"/><path d="M56 8 L44 12 L52 22 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/></svg>
+<text x="1104.0" y="482" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Spear Drill</text>
+<text x="1104.0" y="512" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">INFANTRY</text>
+</g>
+<g><title>Quilted Armour
+Age II  ·  40s  ·  Food 100  Gold 50
+Researched at: Barracks
+Affects: Infantry
+Infantry HP +20%
+Requires: Barracks Lv 2, research prerequisite</title>
+<rect x="1052" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1060" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1062" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M32 10 L52 18 V34 Q52 48 32 56 Q12 48 12 34 V18 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M22 20 V50 M32 16 V54 M42 20 V50 M16 30 H48 M16 40 H48" stroke="#3a2a16" stroke-width="1.2"/></svg>
+<text x="1104.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Quilted</text>
+<text x="1104.0" y="703" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Armour</text>
+<text x="1104.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">INFANTRY</text>
+</g>
+<g><title>Halberd Mastery
+Age III  ·  50s  ·  Food 200  Wood 100  Gold 150
+Researched at: Barracks
+Affects: Infantry
+Infantry attack +2
+Infantry HP +10%
+Requires: Barracks Lv 3, research prerequisite</title>
+<rect x="1052" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1060" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1062" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M30 8 V58" stroke="#ecd9a6" stroke-width="3"/><path d="M30 12 Q52 8 54 24 L30 28 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M30 40 Q46 40 44 54 Q38 46 30 48 Z" fill="#e5c158" stroke="#3a2a16" stroke-width="1.5"/></svg>
+<text x="1104.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Halberd</text>
+<text x="1104.0" y="911" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Mastery</text>
+<text x="1104.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">INFANTRY</text>
+</g>
+<g><title>Imperial Guard Doctrine
+Age IV  ·  60s  ·  Food 250  Gold 250
+Researched at: Barracks
+Affects: Infantry
+Infantry move speed +15%
+Infantry attack speed +15%
+Requires: Barracks Lv 4, research prerequisite</title>
+<rect x="1052" y="992" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1060" y="998" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1062" y="1000" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M14 40 Q14 16 32 16 Q50 16 50 40 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M32 16 Q30 6 40 8" fill="none" stroke="#e5c158" stroke-width="3"/><rect x="12" y="40" width="40" height="5" fill="#ecd9a6" stroke="#3a2a16" stroke-width="1.5"/></svg>
+<text x="1104.0" y="1106" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Imperial</text>
+<text x="1104.0" y="1119" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Guard</text>
+<text x="1104.0" y="1136" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">INFANTRY</text>
+</g>
+<g><title>Dragon Phalanx
+Age V  ·  70s  ·  Food 300  Wood 100  Gold 320
+Researched at: Barracks
+Affects: Infantry
+Infantry HP +25%
+Infantry melee armour +3
+Requires: Barracks Lv 5, research prerequisite</title>
+<rect x="1052" y="1200" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1060" y="1206" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1062" y="1208" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M8 14 H30 V36 Q30 48 19 54 Q8 48 8 36 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M34 14 H56 V36 Q56 48 45 54 Q34 48 34 36 Z" fill="#e5c158" stroke="#3a2a16" stroke-width="2"/><path d="M19 22 V44 M45 22 V44" stroke="#3a2a16" stroke-width="2"/></svg>
+<text x="1104.0" y="1314" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Dragon</text>
+<text x="1104.0" y="1327" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Phalanx</text>
+<text x="1104.0" y="1344" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">INFANTRY</text>
+</g>
+<g><title>Scout Saddles
+Age I  ·  25s  ·  Food 90  Wood 60  Gold 30
+Researched at: Stable
+Affects: Cavalry
+Cavalry move speed +10%
+Cavalry sight +2
+Requires: Stable Lv 1</title>
+<rect x="1202" y="368" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1210" y="374" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1212" y="376" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M12 36 Q32 18 52 36 L48 44 Q32 36 16 44 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><rect x="28" y="44" width="8" height="8" fill="#e5c158" stroke="#3a2a16" stroke-width="1.5"/></svg>
+<text x="1254.0" y="482" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Scout Saddles</text>
+<text x="1254.0" y="512" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">CAVALRY</text>
+</g>
+<g><title>Horse Husbandry
+Age II  ·  45s  ·  Food 150  Gold 75
+Researched at: Stable
+Affects: Cavalry
+Cavalry move speed +10%
+Requires: Stable Lv 2, research prerequisite</title>
+<rect x="1202" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1210" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1212" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M16 18 V40 Q16 54 32 54 Q48 54 48 40 V18" fill="none" stroke="#ecd9a6" stroke-width="6"/><circle cx="16" cy="20" r="2.2" fill="#e5c158"/><circle cx="48" cy="20" r="2.2" fill="#e5c158"/></svg>
+<text x="1254.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Horse</text>
+<text x="1254.0" y="703" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Husbandry</text>
+<text x="1254.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">CAVALRY</text>
+</g>
+<g><title>Horse Barding
+Age III  ·  45s  ·  Food 160  Gold 160
+Researched at: Stable
+Affects: Cavalry
+Cavalry pierce armour +2
+Cavalry HP +20
+Requires: Stable Lv 3, research prerequisite</title>
+<rect x="1202" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1210" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1212" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M10 26 Q32 18 54 26 V44 Q32 52 10 44 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><circle cx="18" cy="31" r="1.8" fill="#3a2a16"/><circle cx="32" cy="31" r="1.8" fill="#3a2a16"/><circle cx="46" cy="31" r="1.8" fill="#3a2a16"/><circle cx="18" cy="40" r="1.8" fill="#3a2a16"/><circle cx="32" cy="40" r="1.8" fill="#3a2a16"/><circle cx="46" cy="40" r="1.8" fill="#3a2a16"/></svg>
+<text x="1254.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Horse Barding</text>
+<text x="1254.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">CAVALRY</text>
+</g>
+<g><title>Cataphract Armour
+Age V  ·  70s  ·  Food 280  Gold 320
+Researched at: Stable
+Affects: Cavalry
+Cavalry melee armour +3
+Cavalry HP +40
+Requires: Stable Lv 5, research prerequisite</title>
+<rect x="1202" y="1200" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1210" y="1206" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1212" y="1208" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M16 20 Q32 10 48 20 L54 56 H10 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M14 32 H50 M12 44 H52" stroke="#3a2a16" stroke-width="2"/></svg>
+<text x="1254.0" y="1314" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Cataphract</text>
+<text x="1254.0" y="1327" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Armour</text>
+<text x="1254.0" y="1344" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">CAVALRY</text>
+</g>
+<g><title>Drill Manuals
+Age II  ·  45s  ·  Food 200  Gold 150
+Researched at: Academy
+Affects: BA+SB
+training speed +15%
+Requires: Academy Lv 2</title>
+<rect x="1352" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1360" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1362" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M10 16 Q20 12 32 18 Q44 12 54 16 V50 Q44 46 32 52 Q20 46 10 50 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M32 18 V52" stroke="#3a2a16" stroke-width="2"/><path d="M16 26 H26 M16 34 H26 M38 26 H48 M38 34 H48" stroke="#3a2a16" stroke-width="1.5"/></svg>
+<text x="1404.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Drill Manuals</text>
+<text x="1404.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">BA+SB</text>
+</g>
+<g><title>Military Logistics
+Age III  ·  55s  ·  Food 250  Gold 200
+Researched at: Academy
+Affects: BA+SB
+Infantry move speed +5%
+Cavalry move speed +5%
+Ranged move speed +5%
+Siege move speed +5%
+Requires: Academy Lv 3, research prerequisite</title>
+<rect x="1352" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1360" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1362" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M8 50 Q24 30 32 34 Q42 38 56 14" fill="none" stroke="#ecd9a6" stroke-width="4" stroke-dasharray="6 3"/><rect x="10" y="40" width="10" height="8" fill="#e5c158" stroke="#3a2a16" stroke-width="1.5"/><path d="M50 10 L58 14 L52 20 Z" fill="#e5c158"/></svg>
+<text x="1404.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Military</text>
+<text x="1404.0" y="911" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Logistics</text>
+<text x="1404.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">BA+SB</text>
+</g>
+<g><title>Art of War
+Age IV  ·  70s  ·  Food 300  Gold 300
+Researched at: Academy
+Affects: BA+SB
+Infantry HP +10%
+Cavalry HP +10%
+Ranged HP +10%
+Requires: Academy Lv 4, research prerequisite</title>
+<rect x="1352" y="992" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1360" y="998" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1362" y="1000" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><rect x="12" y="10" width="40" height="44" rx="3" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M20 18 V46 M28 18 V46 M36 18 V46 M44 18 V46" stroke="#3a2a16" stroke-width="1.5"/><path d="M12 32 H52" stroke="#e5c158" stroke-width="3"/></svg>
+<text x="1404.0" y="1106" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Art of War</text>
+<text x="1404.0" y="1136" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">BA+SB</text>
+</g>
+<g><title>Fletching
+Age I  ·  30s  ·  Food 100  Wood 50
+Researched at: Archery Range
+Affects: ranged
+Ranged attack +1
+Ranged range +0.5
+Requires: Archery Range Lv 1</title>
+<rect x="1502" y="368" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1510" y="374" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1512" y="376" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M12 52 L52 12" stroke="#ecd9a6" stroke-width="3"/><path d="M52 12 L44 14 L50 20 Z" fill="#e5c158"/><path d="M12 52 L10 42 L18 46 Z M12 52 L22 54 L18 46 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="1"/></svg>
+<text x="1554.0" y="482" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Fletching</text>
+<text x="1554.0" y="512" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">RANGED</text>
+</g>
+<g><title>Bodkin Arrows
+Age II  ·  40s  ·  Food 150  Gold 100
+Researched at: Archery Range
+Affects: ranged
+Ranged attack +1
+Ranged range +0.5
+Requires: Archery Range Lv 2, research prerequisite</title>
+<rect x="1502" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1510" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1512" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M14 50 L46 18" stroke="#ecd9a6" stroke-width="3"/><path d="M46 18 L56 8 L52 22 Z" fill="#e5c158" stroke="#3a2a16" stroke-width="1.5"/><path d="M22 50 L54 18" stroke="#ecd9a6" stroke-width="2" opacity="0.7"/></svg>
+<text x="1554.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Bodkin Arrows</text>
+<text x="1554.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">RANGED</text>
+</g>
+<g><title>Padded Archer Armour
+Age III  ·  45s  ·  Food 160  Gold 140
+Researched at: Archery Range
+Affects: ranged
+Ranged melee armour +1
+Ranged pierce armour +1
+Ranged HP +10
+Requires: Archery Range Lv 3, research prerequisite</title>
+<rect x="1502" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1510" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1512" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M18 14 H46 L50 54 H14 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M18 24 H46 M17 34 H47 M16 44 H48" stroke="#3a2a16" stroke-width="1.5" stroke-dasharray="3 2"/></svg>
+<text x="1554.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Padded Archer</text>
+<text x="1554.0" y="911" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Armour</text>
+<text x="1554.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">RANGED</text>
+</g>
+<g><title>Thumb Ring
+Age IV  ·  55s  ·  Food 220  Gold 220
+Researched at: Archery Range
+Affects: ranged
+Ranged attack speed +15%
+Requires: Archery Range Lv 4, research prerequisite</title>
+<rect x="1502" y="992" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1510" y="998" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1512" y="1000" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><circle cx="32" cy="32" r="16" fill="none" stroke="#5fb88a" stroke-width="8"/><circle cx="32" cy="32" r="16" fill="none" stroke="#3a2a16" stroke-width="1"/></svg>
+<text x="1554.0" y="1106" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Thumb Ring</text>
+<text x="1554.0" y="1136" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">RANGED</text>
+</g>
+<g><title>Guild Charter
+Age II  ·  40s  ·  Food 150  Gold 100
+Researched at: Market
+Affects: Market
+market
+Requires: Market Lv 2</title>
+<rect x="1652" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1660" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1662" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><rect x="14" y="12" width="32" height="40" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M20 22 H40 M20 30 H40 M20 38 H34" stroke="#3a2a16" stroke-width="2"/><circle cx="44" cy="48" r="7" fill="#e5c158" stroke="#3a2a16" stroke-width="1.5"/></svg>
+<text x="1704.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Guild Charter</text>
+<text x="1704.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">MARKET</text>
+</g>
+<g><title>Jade Caravans
+Age III  ·  55s  ·  Food 200  Gold 200
+Researched at: Market
+Affects: Market
+jade_income
+Requires: Market Lv 3, research prerequisite</title>
+<rect x="1652" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1660" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1662" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M8 40 Q14 28 22 34 Q26 24 34 30 L50 30 Q56 32 54 40 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M14 40 V52 M24 40 V52 M42 40 V52 M50 40 V52" stroke="#ecd9a6" stroke-width="3"/><path d="M30 18 L36 10 L42 18 L36 26 Z" fill="#5fb88a" stroke="#3a2a16" stroke-width="1.5"/></svg>
+<text x="1704.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Jade Caravans</text>
+<text x="1704.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">MARKET</text>
+</g>
+<g><title>Price Stabilisation
+Age IV  ·  60s  ·  Food 250  Gold 250
+Researched at: Market
+Affects: Market
+market
+Requires: Market Lv 4, research prerequisite</title>
+<rect x="1652" y="992" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1660" y="998" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1662" y="1000" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M32 12 V50 M18 50 H46" stroke="#ecd9a6" stroke-width="3"/><path d="M12 22 H52" stroke="#ecd9a6" stroke-width="3"/><path d="M12 22 L6 36 H18 Z M52 22 L46 36 H58 Z" fill="#e5c158" stroke="#3a2a16" stroke-width="1.5"/></svg>
+<text x="1704.0" y="1106" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Price</text>
+<text x="1704.0" y="1119" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Stabilisation</text>
+<text x="1704.0" y="1136" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">MARKET</text>
+</g>
+<g><title>Siege Engineers
+Age II  ·  45s  ·  Food 150  Wood 150
+Researched at: Siege Workshop
+Affects: siege
+Siege move speed +12%
+Requires: Siege Workshop Lv 2</title>
+<rect x="1802" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1810" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1812" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><rect x="12" y="26" width="40" height="14" rx="2" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><circle cx="20" cy="46" r="6" fill="none" stroke="#ecd9a6" stroke-width="3"/><circle cx="44" cy="46" r="6" fill="none" stroke="#ecd9a6" stroke-width="3"/><path d="M8 20 H24 M10 14 H20" stroke="#e5c158" stroke-width="3"/></svg>
+<text x="1854.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Siege</text>
+<text x="1854.0" y="703" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Engineers</text>
+<text x="1854.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">SIEGE</text>
+</g>
+<g><title>Reinforced Carriages
+Age III  ·  55s  ·  Wood 250  Gold 150
+Researched at: Siege Workshop
+Affects: siege
+Siege HP +20%
+Siege pierce armour +2
+Requires: Siege Workshop Lv 3, research prerequisite</title>
+<rect x="1802" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1810" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1812" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><rect x="12" y="22" width="40" height="18" rx="2" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M20 22 V40 M32 22 V40 M44 22 V40" stroke="#3a2a16" stroke-width="3"/><circle cx="20" cy="48" r="5" fill="#e5c158"/><circle cx="44" cy="48" r="5" fill="#e5c158"/></svg>
+<text x="1854.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Reinforced</text>
+<text x="1854.0" y="911" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Carriages</text>
+<text x="1854.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">SIEGE</text>
+</g>
+<g><title>Gunpowder Casting
+Age IV  ·  65s  ·  Wood 300  Gold 250
+Researched at: Siege Workshop
+Affects: siege
+Siege attack +15%
+Requires: Siege Workshop Lv 4, research prerequisite</title>
+<rect x="1802" y="992" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1810" y="998" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1812" y="1000" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><rect x="10" y="26" width="34" height="12" rx="6" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><circle cx="52" cy="32" r="5" fill="#3a2a16" stroke="#ecd9a6" stroke-width="2"/><path d="M20 44 Q16 52 24 54 Q30 50 26 44 Z" fill="#e5c158"/></svg>
+<text x="1854.0" y="1106" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Gunpowder</text>
+<text x="1854.0" y="1119" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Casting</text>
+<text x="1854.0" y="1136" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">SIEGE</text>
+</g>
+<g><title>Herbal Medicine
+Age II  ·  40s  ·  Food 120  Gold 100
+Researched at: Temple
+Affects: monk
+heal
+Requires: Temple Lv 2</title>
+<rect x="1952" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1960" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1962" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M32 54 V24" stroke="#ecd9a6" stroke-width="3"/><path d="M32 30 Q18 26 16 14 Q30 16 32 30 Z M32 36 Q46 32 48 20 Q34 22 32 36 Z" fill="#5fb88a" stroke="#3a2a16" stroke-width="1.5"/><path d="M24 54 H40" stroke="#ecd9a6" stroke-width="3"/></svg>
+<text x="2004.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Herbal</text>
+<text x="2004.0" y="703" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Medicine</text>
+<text x="2004.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">MONK</text>
+</g>
+<g><title>Monastic Discipline
+Age III  ·  50s  ·  Food 180  Gold 160
+Researched at: Temple
+Affects: monk
+Monk HP +30%
+Monk move speed +10%
+Requires: Temple Lv 3, research prerequisite</title>
+<rect x="1952" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1960" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1962" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><circle cx="32" cy="18" r="7" fill="#ecd9a6" stroke="#3a2a16" stroke-width="1.5"/><path d="M20 54 Q20 30 32 28 Q44 30 44 54 Z" fill="#e5c158" stroke="#3a2a16" stroke-width="2"/><path d="M12 40 H52" stroke="#ecd9a6" stroke-width="3"/></svg>
+<text x="2004.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Monastic</text>
+<text x="2004.0" y="911" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Discipline</text>
+<text x="2004.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">MONK</text>
+</g>
+<g><title>Sanctuary
+Age IV  ·  60s  ·  Food 220  Gold 220
+Researched at: Temple
+Affects: monk
+heal
+Requires: Temple Lv 4, research prerequisite</title>
+<rect x="1952" y="992" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="1960" y="998" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="1962" y="1000" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M10 28 L32 12 L54 28 Z" fill="#e5c158" stroke="#3a2a16" stroke-width="2"/><rect x="16" y="28" width="32" height="24" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M32 34 V46 M26 40 H38" stroke="#5fb88a" stroke-width="4"/></svg>
+<text x="2004.0" y="1106" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Sanctuary</text>
+<text x="2004.0" y="1136" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">MONK</text>
+</g>
+<g><title>Murder Holes
+Age II  ·  40s  ·  Wood 120  Stone 100
+Researched at: Watch Tower
+Affects: Watch Tower
+tower
+Requires: Watch Tower Lv 2</title>
+<rect x="2102" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="2110" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="2112" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><rect x="18" y="10" width="28" height="44" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><rect x="24" y="44" width="5" height="10" fill="#3a2a16"/><rect x="35" y="44" width="5" height="10" fill="#3a2a16"/><path d="M26 36 V48 M37 36 V48" stroke="#e5c158" stroke-width="2"/></svg>
+<text x="2154.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Murder Holes</text>
+<text x="2154.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">WATCH TOWER</text>
+</g>
+<g><title>Masonry
+Age II  ·  45s  ·  Wood 150  Stone 150
+Researched at: Watch Tower
+Affects: all_buildings
+all buildings HP +10%
+Requires: Watch Tower Lv 2</title>
+<rect x="2220" y="576" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="2228" y="582" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="2230" y="584" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M10 20 H54 V50 H10 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M10 30 H54 M10 40 H54 M24 20 V30 M40 20 V30 M16 30 V40 M32 30 V40 M48 30 V40 M24 40 V50 M40 40 V50" stroke="#3a2a16" stroke-width="1.5"/></svg>
+<text x="2272.0" y="690" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Masonry</text>
+<text x="2272.0" y="720" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">ALL_BUILDINGS</text>
+</g>
+<g><title>Tower Crossbows
+Age III  ·  50s  ·  Wood 200  Gold 120
+Researched at: Watch Tower
+Affects: Watch Tower
+tower
+tower
+Requires: Watch Tower Lv 3, research prerequisite</title>
+<rect x="2102" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="2110" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="2112" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M14 32 Q32 12 50 32" fill="none" stroke="#ecd9a6" stroke-width="4"/><path d="M32 22 V54" stroke="#ecd9a6" stroke-width="4"/><path d="M14 32 L32 44 L50 32" fill="none" stroke="#3a2a16" stroke-width="1.5"/><path d="M32 8 L28 18 H36 Z" fill="#e5c158"/></svg>
+<text x="2154.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Tower</text>
+<text x="2154.0" y="911" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Crossbows</text>
+<text x="2154.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">WATCH TOWER</text>
+</g>
+<g><title>Fortified Walls
+Age III  ·  55s  ·  Stone 300  Gold 100
+Researched at: Watch Tower
+Affects: Watch Tower
+Wall HP +30%
+Gate HP +30%
+Watch Tower HP +20%
+Requires: Watch Tower Lv 3, research prerequisite</title>
+<rect x="2220" y="784" width="104" height="148" rx="10" fill="#2b2519" stroke="#8fd08a" stroke-width="1.5"/>
+<rect x="2228" y="790" width="88" height="88" rx="8" fill="#3f7d3b"/>
+<svg x="2230" y="792" width="84" height="84" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="10" fill="#2a2219" stroke="#c9a14a" stroke-width="3"/><rect x="7" y="7" width="50" height="50" rx="7" fill="none" stroke="#c9a14a" stroke-width="0.8" opacity="0.6"/><path d="M8 24 H16 V18 H24 V24 H32 V18 H40 V24 H48 V18 H56 V54 H8 Z" fill="#ecd9a6" stroke="#3a2a16" stroke-width="2"/><path d="M26 54 V40 Q32 34 38 40 V54" fill="#3a2a16"/><path d="M8 32 H56" stroke="#e5c158" stroke-width="3"/></svg>
+<text x="2272.0" y="898" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Fortified</text>
+<text x="2272.0" y="911" text-anchor="middle" fill="#f0e8d5" font-size="11.5">Walls</text>
+<text x="2272.0" y="928" text-anchor="middle" fill="#c9a14a" font-size="9.5" letter-spacing="0.3">WATCH TOWER</text>
+</g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs><radialGradient id="disc" cx="0.42" cy="0.36" r="0.7"><stop offset="0" stop-color="#c4f2da" stop-opacity="1"/><stop offset="0.65" stop-color="#4fb38a" stop-opacity="1"/><stop offset="1" stop-color="#17604a" stop-opacity="1"/></radialGradient><linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0a8" stop-opacity="1"/><stop offset="0.5" stop-color="#e0b040" stop-opacity="1"/><stop offset="1" stop-color="#8a5e10" stop-opacity="1"/></linearGradient><radialGradient id="ray" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff4b8" stop-opacity="1"/><stop offset="0.6" stop-color="#f0c040" stop-opacity="0.95"/><stop offset="1" stop-color="#c88a10" stop-opacity="0.2"/></radialGradient></defs>
+<polygon points="37.60,20.67 48.00,24.00 37.60,27.33" fill="url(#ray)"/>
+<polygon points="37.84,26.13 44.33,32.42 35.29,32.28" fill="url(#ray)"/>
+<polygon points="35.97,31.26 40.97,40.97 31.26,35.97" fill="url(#ray)"/>
+<polygon points="32.28,35.29 32.42,44.33 26.13,37.84" fill="url(#ray)"/>
+<polygon points="27.33,37.60 24.00,48.00 20.67,37.60" fill="url(#ray)"/>
+<polygon points="21.87,37.84 15.58,44.33 15.72,35.29" fill="url(#ray)"/>
+<polygon points="16.74,35.97 7.03,40.97 12.03,31.26" fill="url(#ray)"/>
+<polygon points="12.71,32.28 3.67,32.42 10.16,26.13" fill="url(#ray)"/>
+<polygon points="10.40,27.33 0.00,24.00 10.40,20.67" fill="url(#ray)"/>
+<polygon points="10.16,21.87 3.67,15.58 12.71,15.72" fill="url(#ray)"/>
+<polygon points="12.03,16.74 7.03,7.03 16.74,12.03" fill="url(#ray)"/>
+<polygon points="15.72,12.71 15.58,3.67 21.87,10.16" fill="url(#ray)"/>
+<polygon points="20.67,10.40 24.00,0.00 27.33,10.40" fill="url(#ray)"/>
+<polygon points="26.13,10.16 32.42,3.67 32.28,12.71" fill="url(#ray)"/>
+<polygon points="31.26,12.03 40.97,7.03 35.97,16.74" fill="url(#ray)"/>
+<polygon points="35.29,15.72 44.33,15.58 37.84,21.87" fill="url(#ray)"/>
+<polygon points="42.85,31.81 31.81,42.85 16.19,42.85 5.15,31.81 5.15,16.19 16.19,5.15 31.81,5.15 42.85,16.19" fill="#0b0907"/>
+<polygon points="41.74,31.35 31.35,41.74 16.65,41.74 6.26,31.35 6.26,16.65 16.65,6.26 31.35,6.26 41.74,16.65" fill="url(#ring)"/>
+<polygon points="38.60,30.05 30.05,38.60 17.95,38.60 9.40,30.05 9.40,17.95 17.95,9.40 30.05,9.40 38.60,17.95" fill="#0b0907"/>
+<circle cx="24.0" cy="24.0" r="14.8" fill="url(#disc)"/>
+<circle cx="24.0" cy="24.0" r="12.8" fill="none" stroke="#fff0a8" stroke-opacity="0.65" stroke-width="0.8"/>
+<path d="M14.0 16.0 A13.0 13.0 0 0 1 28.0 11.6" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="1.4" stroke-linecap="round"/>
+<g fill="#000" fill-opacity="0.55" transform="translate(0.9 1.1)"><polygon points="17.34,16.55 21.43,16.55 24.00,27.40 27.60,16.55 30.66,16.55 25.19,32.05 22.81,32.05"/><rect x="16.31" y="16.55" width="7.50" height="1.71"/><rect x="25.21" y="16.55" width="7.50" height="1.71"/></g><g fill="#fff4c0" stroke="#2a1a08" stroke-width="0.5"><polygon points="17.34,16.55 21.43,16.55 24.00,27.40 27.60,16.55 30.66,16.55 25.19,32.05 22.81,32.05"/><rect x="16.31" y="16.55" width="7.50" height="1.71"/><rect x="25.21" y="16.55" width="7.50" height="1.71"/></g>
+</svg>

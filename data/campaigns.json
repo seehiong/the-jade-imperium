@@ -1,0 +1,1379 @@
+{
+  "_doc": "Dual 5-chapter Campaign catalog (Chinese and European campaigns). Loaded by MainMenu and RTSCampaignDirector.",
+  "schema_version": 1,
+  "difficulty_modifiers": {
+    "easy": {
+      "label": "Easy",
+      "wave_size_mult": 0.75,
+      "wave_interval_mult": 1.25,
+      "rival_jade_rate_mult": 0.75,
+      "rival_scout_steer": false,
+      "player_res_bonus": { "food": 120, "wood": 120, "stone": 60 }
+    },
+    "normal": {
+      "label": "Normal",
+      "wave_size_mult": 1.0,
+      "wave_interval_mult": 1.0,
+      "rival_jade_rate_mult": 1.0,
+      "player_res_bonus": {}
+    },
+    "hard": {
+      "label": "Hard",
+      "wave_size_mult": 1.35,
+      "wave_interval_mult": 0.80,
+      "rival_jade_rate_mult": 1.30,
+      "rival_steer_delay_mult": 0.5,
+      "player_res_bonus": {}
+    }
+  },
+  "campaigns": [
+    {
+      "id": "chinese",
+      "title": "The Jade Imperium",
+      "subtitle": "Ascend from frontier valley to imperial mandate",
+      "settlement": "chinese",
+      "default_sigil": "sigil_cn_qin",
+      "default_color": [0.14, 0.28, 0.56],
+      "general_name": "General Lin Yue",
+      "chapters": [
+        {
+          "id": "cn_ch1",
+          "number": 1,
+          "archetype": "frontier_consolidation",
+          "archetype_label": "Frontier Consolidation",
+          "title": "Jade Valley Vanguard",
+          "map_path": "res://maps/campaign/cn_ch1_frontier.rtsmap",
+          "briefing": "Rogue warlords have seized the northern valley above our frontier settlement. Establish steady timber and farm supplies, raise a garrison of Infantry, and break their forward camp before they overrun the pass.",
+          "player": {
+            "start_age": 1,
+            "age_cap": 2,
+            "start_resources": { "food": 350, "wood": 400, "stone": 200, "gold": 120, "jade": 0 }
+          },
+          "enemy": {
+            "settlement": "chinese",
+            "sigil": "sigil_cn_tiger",
+            "color": [0.72, 0.14, 0.12],
+            "ai_mode": "human",
+            "style": "rush",
+            "start_age": 1,
+            "age_cap": 2,
+            "start_resources": { "food": 260, "wood": 320, "stone": 120, "gold": 80, "jade": 0 },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": { "mode": "default" },
+          "wave_schedule": {},
+          "objectives": [
+            { "id": "wood", "text": "Gather 300 Wood", "type": "gathered", "resource": "wood", "goal": 300, "required": true },
+            { "id": "barracks", "text": "Construct a Barracks", "type": "buildings", "building": "BA", "goal": 1, "required": true },
+            { "id": "halberds", "text": "Muster 6 Infantry", "type": "units", "unit": "infantry", "goal": 6, "required": true },
+            { "id": "defeat_warlord", "text": "Destroy the Northern Stronghold", "type": "enemy_defeated", "goal": 1, "required": true }
+          ],
+          "defeat_conditions": [
+            { "type": "tc_lost" }
+          ],
+          "dispatches": [
+            { "trigger": "at_time", "sec": 4, "speaker": "General Lin Yue", "text": "Put our villagers to timber and farms immediately. Rival scouts prowl beyond the ridge.", "focus_tag": "player_tc" },
+            { "trigger": "at_time", "sec": 75, "speaker": "Frontier Scout", "text": "The enemy camp north-east of the gorge is raising militias. Ready a Barracks and Watch Tower.", "focus_tag": "enemy_tc" }
+          ]
+        },
+        {
+          "id": "cn_ch2",
+          "number": 2,
+          "archetype": "timed_defense",
+          "archetype_label": "Timed Defense",
+          "title": "Hold the Mountain Pass",
+          "map_path": "res://maps/campaign/cn_ch2_defense.rtsmap",
+          "briefing": "Steppeland raiders and renegade battalions are converging on the twin mountain passes. Wall the approaches, man Watch Towers, and keep our Town Center standing until imperial relief arrives in six minutes.",
+          "player": {
+            "start_age": 2,
+            "age_cap": 3,
+            "start_resources": { "food": 450, "wood": 600, "stone": 450, "gold": 250, "jade": 25 }
+          },
+          "enemy": {
+            "settlement": "chinese",
+            "sigil": "sigil_cn_tiger",
+            "color": [0.72, 0.14, 0.12],
+            "ai_mode": "off",
+            "style": "aggressive",
+            "start_age": 2,
+            "age_cap": 3,
+            "start_resources": { "food": 0, "wood": 0, "stone": 0, "gold": 0, "jade": 0 },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": { "mode": "default" },
+          "wave_schedule": {
+            "ignore_camp_destruction": true,
+            "first_wave": 55,
+            "interval": 75,
+            "base": 4,
+            "per_wave": 2,
+            "per_age": 1,
+            "max_wave": 14,
+            "waves_per_age": 2,
+            "off_map_spawns": [[7, 3], [39, 3]]
+          },
+          "objectives": [
+            { "id": "towers", "text": "Build 2 Watch Towers", "type": "buildings", "building": "WT", "goal": 2, "required": true },
+            { "id": "survive", "text": "Hold the Pass until Relief Arrives", "type": "survive_time", "goal": 360, "required": true }
+          ],
+          "defeat_conditions": [
+            { "type": "tc_lost" }
+          ],
+          "dispatches": [
+            { "trigger": "at_time", "sec": 4, "speaker": "General Lin Yue", "text": "Seal both northern passes with stone walls and Watch Towers before the first assault arrives.", "focus_tag": "player_tc" },
+            { "trigger": "at_time", "sec": 180, "speaker": "Signal Corps", "text": "Halfway to relief! Reinforce damaged walls and garrison ranged troops inside Watch Towers.", "focus_tag": "player_tc" }
+          ]
+        },
+        {
+          "id": "cn_ch3",
+          "number": 3,
+          "archetype": "jade_race",
+          "archetype_label": "Jade Chest Race",
+          "title": "Expedition for the Spirit Vein",
+          "map_path": "res://maps/campaign/cn_ch3_jade_race.rtsmap",
+          "briefing": "Ancient spirit caches have surfaced across the river basin. Scouts can find the caches, but only villagers or soldiers can open them: send escorted work parties to secure 250 Jade and raise the settlement to Age III before the rival faction claims the Spirit Vein for themselves.",
+          "player": {
+            "start_age": 2,
+            "age_cap": 4,
+            "start_resources": { "food": 450, "wood": 450, "stone": 250, "gold": 250, "jade": 0 },
+            "preplaced_units": [{ "kind": "scout", "cell": [11, 31] }]
+          },
+          "enemy": {
+            "settlement": "chinese",
+            "sigil": "sigil_cn_phoenix",
+            "color": [0.72, 0.14, 0.12],
+            "ai_mode": "human",
+            "style": "balanced",
+            "start_age": 2,
+            "age_cap": 4,
+            "start_resources": { "food": 400, "wood": 400, "stone": 200, "gold": 200, "jade": 0 },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": {
+            "mode": "fixed_and_periodic",
+            "respawn_interval_sec": 35,
+            "respawn_amount": 50,
+            "rival_caravan_interval_sec": 48,
+            "rival_caravan_amount": 25,
+            "rival_steer_delay_sec": 240,
+            "fixed_chests": [
+              { "cell": [20, 15], "amount": 50 },
+              { "cell": [28, 13], "amount": 50 },
+              { "cell": [35, 16], "amount": 50 },
+              { "cell": [16, 26], "amount": 50 },
+              { "cell": [28, 28], "amount": 50 },
+              { "cell": [38, 26], "amount": 50 },
+              { "cell": [28, 6], "amount": 50 },
+              { "cell": [28, 35], "amount": 50 },
+              { "cell": [8, 12], "amount": 50 }
+            ],
+            "respawn_cells": [
+              [24, 21], [32, 21], [48, 28], [14, 16], [42, 26], [22, 32]
+            ]
+          },
+          "wave_schedule": {},
+          "objectives": [
+            { "id": "jade_goal", "text": "Collect 250 Jade from Caches", "type": "jade_collected", "goal": 250, "required": true },
+            { "id": "age_goal", "text": "Advance to Age III", "type": "age", "goal": 3, "required": true }
+          ],
+          "defeat_conditions": [
+            { "type": "tc_lost" },
+            { "type": "rival_jade_limit", "goal": 250, "reason": "The rival expedition collected 250 Jade first." }
+          ],
+          "dispatches": [
+            { "trigger": "at_time", "sec": 4, "speaker": "General Lin Yue", "text": "Train extra Scouts or Cavalry and sweep the river fords! New Jade caches will also emerge periodically.", "focus_tag": "player_tc" },
+            { "trigger": "on_enemy_jade", "amount": 125, "speaker": "Scout Report", "text": "Warning: the rival expedition is halfway to claiming the Spirit Vein!", "focus_tag": "enemy_tc" }
+          ]
+        },
+        {
+          "id": "cn_ch4",
+          "number": 4,
+          "archetype": "siege_assault",
+          "archetype_label": "River Crossing & Siege Assault",
+          "title": "Breach of the Iron Ford",
+          "map_path": "res://maps/campaign/cn_ch4_siege.rtsmap",
+          "briefing": "A fortified European expeditionary bastion controls the northern bank beyond two broad river fords. Assemble a Siege Workshop in Age III, escort Mangonels or Rams across the crossings, and raze their Citadel.",
+          "player": {
+            "start_age": 3,
+            "age_cap": 4,
+            "start_resources": { "food": 650, "wood": 700, "stone": 450, "gold": 500, "jade": 60 }
+          },
+          "enemy": {
+            "settlement": "european",
+            "sigil": "sigil_eu_tower",
+            "color": [0.72, 0.14, 0.12],
+            "ai_mode": "human",
+            "style": "turtle",
+            "start_age": 3,
+            "age_cap": 4,
+            "start_resources": { "food": 400, "wood": 450, "stone": 300, "gold": 350, "jade": 40 },
+            "preplaced_buildings": [
+              { "id": "TC", "cell": [46, 10], "turns": 0, "tag": "citadel" },
+              { "id": "BA", "cell": [41, 10], "turns": 0 },
+              { "id": "AR", "cell": [51, 10], "turns": 0 },
+              { "id": "HS", "cell": [41, 6], "turns": 0 },
+              { "id": "HS", "cell": [51, 6], "turns": 0 },
+              { "id": "WT", "cell": [41, 15], "turns": 0 },
+              { "id": "WT", "cell": [51, 15], "turns": 0 },
+              { "id": "WL", "cell": [40, 17], "turns": 0 },
+              { "id": "WL", "cell": [41, 17], "turns": 0 },
+              { "id": "WL", "cell": [42, 17], "turns": 0 },
+              { "id": "WL", "cell": [43, 17], "turns": 0 },
+              { "id": "GT", "cell": [44, 17], "turns": 0 },
+              { "id": "WL", "cell": [45, 17], "turns": 0 },
+              { "id": "WL", "cell": [46, 17], "turns": 0 },
+              { "id": "WL", "cell": [47, 17], "turns": 0 },
+              { "id": "GT", "cell": [48, 17], "turns": 0 },
+              { "id": "WL", "cell": [49, 17], "turns": 0 },
+              { "id": "WL", "cell": [50, 17], "turns": 0 },
+              { "id": "WL", "cell": [51, 17], "turns": 0 },
+              { "id": "WL", "cell": [52, 17], "turns": 0 }
+            ],
+            "preplaced_units": [
+              { "kind": "infantry", "cell": [43, 14], "tier": 3, "hold": true },
+              { "kind": "infantry", "cell": [45, 14], "tier": 3, "hold": true },
+              { "kind": "infantry", "cell": [48, 14], "tier": 3, "hold": true },
+              { "kind": "ranged", "cell": [42, 15], "tier": 3, "hold": true },
+              { "kind": "ranged", "cell": [50, 15], "tier": 3, "hold": true },
+              { "kind": "cavalry", "cell": [46, 13], "tier": 3, "hold": false },
+              { "kind": "cavalry", "cell": [49, 13], "tier": 3, "hold": false }
+            ]
+          },
+          "jade_setup": { "mode": "default" },
+          "wave_schedule": {},
+          "objectives": [
+            { "id": "siege_shop", "text": "Construct a Siege Workshop", "type": "buildings", "building": "SG", "goal": 1, "required": true },
+            { "id": "destroy_citadel", "text": "Destroy the European River Citadel", "type": "destroy_tagged", "tag": "citadel", "goal": 1, "required": true }
+          ],
+          "defeat_conditions": [
+            { "type": "tc_lost" }
+          ],
+          "dispatches": [
+            { "trigger": "at_time", "sec": 4, "speaker": "General Lin Yue", "text": "Stone walls and towers guard their northern bank. Train Siege engines to batter open the gates.", "focus_tag": "citadel" },
+            { "trigger": "on_objective", "objective_id": "siege_shop", "speaker": "Siege Master", "text": "Siege Workshop operational! Guard our engines with Infantry and Cavalry as they cross the fords.", "focus_tag": "citadel" }
+          ]
+        },
+        {
+          "id": "cn_ch5",
+          "number": 5,
+          "archetype": "imperial_clash",
+          "archetype_label": "Grand Imperial Clash",
+          "title": "Mandate of the Jade Imperium",
+          "map_path": "res://maps/campaign/cn_ch5_imperial.rtsmap",
+          "briefing": "The European Crown has marshaled an imperial expedition across the Great River. Ascend to the Imperial Age, marshal combined-arms regiments and heavy artillery, and crush their grand stronghold.",
+          "player": {
+            "start_age": 2,
+            "age_cap": 5,
+            "start_resources": { "food": 550, "wood": 600, "stone": 350, "gold": 350, "jade": 75 }
+          },
+          "enemy": {
+            "settlement": "european",
+            "sigil": "sigil_eu_eagle",
+            "color": [0.72, 0.14, 0.12],
+            "ai_mode": "human",
+            "style": "aggressive",
+            "start_age": 2,
+            "age_cap": 5,
+            "start_resources": { "food": 550, "wood": 600, "stone": 350, "gold": 350, "jade": 75 },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": { "mode": "default" },
+          "wave_schedule": {},
+          "objectives": [
+            { "id": "reach_age4", "text": "Advance to Industrial Age (Optional)", "type": "age", "goal": 4, "required": false },
+            { "id": "conquest", "text": "Defeat the European Imperial Stronghold", "type": "enemy_defeated", "goal": 1, "required": true }
+          ],
+          "defeat_conditions": [
+            { "type": "tc_lost" }
+          ],
+          "dispatches": [
+            { "trigger": "at_time", "sec": 5, "speaker": "General Lin Yue", "text": "This final campaign decides the valley. Expand across the central mines and prepare for fierce counter-attacks.", "focus_tag": "player_tc" },
+            { "trigger": "on_age", "age": 4, "speaker": "Imperial Chronicler", "text": "Industrial gunpowder and heavy siege engines are now unlocked at our workshops.", "focus_tag": "player_tc" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "european",
+      "title": "The Eastern Expedition",
+      "subtitle": "Carve an outpost into an eastern empire",
+      "settlement": "european",
+      "default_sigil": "sigil_eu_lion",
+      "default_color": [0.68, 0.16, 0.15],
+      "general_name": "Commander Valerius",
+      "chapters": [
+        {
+          "id": "eu_ch1",
+          "number": 1,
+          "archetype": "frontier_consolidation",
+          "archetype_label": "Frontier Consolidation",
+          "title": "Outpost of the Dawn",
+          "map_path": "res://maps/campaign/eu_ch1_frontier.rtsmap",
+          "briefing": "Our landing company has raised a coastal Town Center, but local brigands threaten our supply lines from the interior ridge. Secure timber, train Infantry, and clear their camp.",
+          "player": {
+            "start_age": 1,
+            "age_cap": 2,
+            "start_resources": { "food": 350, "wood": 400, "stone": 200, "gold": 120, "jade": 0 }
+          },
+          "enemy": {
+            "settlement": "european",
+            "sigil": "sigil_eu_stag",
+            "color": [0.18, 0.18, 0.20],
+            "ai_mode": "human",
+            "style": "rush",
+            "start_age": 1,
+            "age_cap": 2,
+            "start_resources": { "food": 260, "wood": 320, "stone": 120, "gold": 80, "jade": 0 },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": { "mode": "default" },
+          "wave_schedule": {},
+          "objectives": [
+            { "id": "wood", "text": "Gather 300 Wood", "type": "gathered", "resource": "wood", "goal": 300, "required": true },
+            { "id": "barracks", "text": "Construct a Barracks", "type": "buildings", "building": "BA", "goal": 1, "required": true },
+            { "id": "infantry", "text": "Muster 6 Infantry", "type": "units", "unit": "infantry", "goal": 6, "required": true },
+            { "id": "defeat_brigands", "text": "Destroy the Brigand Stronghold", "type": "enemy_defeated", "goal": 1, "required": true }
+          ],
+          "defeat_conditions": [
+            { "type": "tc_lost" }
+          ],
+          "dispatches": [
+            { "trigger": "at_time", "sec": 4, "speaker": "Commander Valerius", "text": "Keep the landing shore supplied. Gather lumber, raise a Barracks, and sweep the inland trail.", "focus_tag": "player_tc" },
+            { "trigger": "at_time", "sec": 75, "speaker": "Lookout", "text": "Hostile riders sighted to the north-east. Prepare spearmen before they raid our woodcutters.", "focus_tag": "enemy_tc" }
+          ]
+        },
+        {
+          "id": "eu_ch2",
+          "number": 2,
+          "archetype": "timed_defense",
+          "archetype_label": "Timed Defense",
+          "title": "Bastion on the Estuary",
+          "map_path": "res://maps/campaign/eu_ch2_defense.rtsmap",
+          "briefing": "Enemy columns are marching down toward the twin estuary crossings. Fortify both causeways with stone walls and Watch Towers, and endure their assaults for six minutes until fleet reinforcements land.",
+          "player": {
+            "start_age": 2,
+            "age_cap": 3,
+            "start_resources": { "food": 450, "wood": 600, "stone": 450, "gold": 250, "jade": 25 }
+          },
+          "enemy": {
+            "settlement": "european",
+            "sigil": "sigil_eu_stag",
+            "color": [0.18, 0.18, 0.20],
+            "ai_mode": "off",
+            "style": "aggressive",
+            "start_age": 2,
+            "age_cap": 3,
+            "start_resources": { "food": 0, "wood": 0, "stone": 0, "gold": 0, "jade": 0 },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": { "mode": "default" },
+          "wave_schedule": {
+            "ignore_camp_destruction": true,
+            "first_wave": 55,
+            "interval": 75,
+            "base": 4,
+            "per_wave": 2,
+            "per_age": 1,
+            "max_wave": 14,
+            "waves_per_age": 2,
+            "off_map_spawns": [[7, 3], [39, 3]]
+          },
+          "objectives": [
+            { "id": "towers", "text": "Build 2 Watch Towers", "type": "buildings", "building": "WT", "goal": 2, "required": true },
+            { "id": "survive", "text": "Hold the Estuary Until Fleet Relief", "type": "survive_time", "goal": 360, "required": true }
+          ],
+          "defeat_conditions": [
+            { "type": "tc_lost" }
+          ],
+          "dispatches": [
+            { "trigger": "at_time", "sec": 4, "speaker": "Commander Valerius", "text": "Block both estuary fords immediately! Keep archers ready inside our Watch Towers.", "focus_tag": "player_tc" },
+            { "trigger": "at_time", "sec": 180, "speaker": "Quartermaster", "text": "Three minutes remain! Enemy waves now field heavier siege—keep stone ready for repairs.", "focus_tag": "player_tc" }
+          ]
+        },
+        {
+          "id": "eu_ch3",
+          "number": 3,
+          "archetype": "jade_race",
+          "archetype_label": "Jade Chest Race",
+          "title": "The Jade Mandate",
+          "map_path": "res://maps/campaign/eu_ch3_jade_race.rtsmap",
+          "briefing": "Imperial Chinese outriders are scouring the highlands for ancient Jade relics. Scouts can find the caches, but only villagers or soldiers can open them: secure 250 Jade from the valley caches and newly surfaced deposits, and advance to Age III, before their expedition collects the quota.",
+          "player": {
+            "start_age": 2,
+            "age_cap": 4,
+            "start_resources": { "food": 450, "wood": 450, "stone": 250, "gold": 250, "jade": 0 },
+            "preplaced_units": [{ "kind": "scout", "cell": [11, 31] }]
+          },
+          "enemy": {
+            "settlement": "chinese",
+            "sigil": "sigil_cn_dragon",
+            "color": [0.14, 0.48, 0.34],
+            "ai_mode": "human",
+            "style": "balanced",
+            "start_age": 2,
+            "age_cap": 4,
+            "start_resources": { "food": 400, "wood": 400, "stone": 200, "gold": 200, "jade": 0 },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": {
+            "mode": "fixed_and_periodic",
+            "respawn_interval_sec": 35,
+            "respawn_amount": 50,
+            "rival_caravan_interval_sec": 48,
+            "rival_caravan_amount": 25,
+            "rival_steer_delay_sec": 240,
+            "fixed_chests": [
+              { "cell": [20, 15], "amount": 50 },
+              { "cell": [28, 13], "amount": 50 },
+              { "cell": [35, 16], "amount": 50 },
+              { "cell": [16, 26], "amount": 50 },
+              { "cell": [28, 28], "amount": 50 },
+              { "cell": [38, 26], "amount": 50 },
+              { "cell": [28, 6], "amount": 50 },
+              { "cell": [28, 35], "amount": 50 },
+              { "cell": [8, 12], "amount": 50 }
+            ],
+            "respawn_cells": [
+              [24, 21], [32, 21], [48, 28], [14, 16], [42, 26], [22, 32]
+            ]
+          },
+          "wave_schedule": {},
+          "objectives": [
+            { "id": "jade_goal", "text": "Secure 250 Jade from Caches", "type": "jade_collected", "goal": 250, "required": true },
+            { "id": "age_goal", "text": "Advance to Age III", "type": "age", "goal": 3, "required": true }
+          ],
+          "defeat_conditions": [
+            { "type": "tc_lost" },
+            { "type": "rival_jade_limit", "goal": 250, "reason": "The Chinese expedition secured 250 Jade first." }
+          ],
+          "dispatches": [
+            { "trigger": "at_time", "sec": 4, "speaker": "Commander Valerius", "text": "Send Scouts and Light Cavalry across all three fords before the Imperial patrols sweep the ridge!", "focus_tag": "player_tc" },
+            { "trigger": "on_enemy_jade", "amount": 125, "speaker": "Outrider Report", "text": "The Chinese vanguard is halfway to their 250 Jade quota—intercept their patrols!", "focus_tag": "enemy_tc" }
+          ]
+        },
+        {
+          "id": "eu_ch4",
+          "number": 4,
+          "archetype": "siege_assault",
+          "archetype_label": "River Crossing & Siege Assault",
+          "title": "Storming the Dragon Bastion",
+          "map_path": "res://maps/campaign/eu_ch4_siege.rtsmap",
+          "briefing": "A walled Chinese stronghold bars our march into the northern highlands. Construct a Siege Workshop, move heavy artillery across the wide river crossings, and bring down their Dragon Citadel.",
+          "player": {
+            "start_age": 3,
+            "age_cap": 4,
+            "start_resources": { "food": 650, "wood": 700, "stone": 450, "gold": 500, "jade": 60 }
+          },
+          "enemy": {
+            "settlement": "chinese",
+            "sigil": "sigil_cn_dragon",
+            "color": [0.14, 0.48, 0.34],
+            "ai_mode": "human",
+            "style": "turtle",
+            "start_age": 3,
+            "age_cap": 4,
+            "start_resources": { "food": 400, "wood": 450, "stone": 300, "gold": 350, "jade": 40 },
+            "preplaced_buildings": [
+              { "id": "TC", "cell": [46, 10], "turns": 0, "tag": "citadel" },
+              { "id": "BA", "cell": [41, 10], "turns": 0 },
+              { "id": "AR", "cell": [51, 10], "turns": 0 },
+              { "id": "HS", "cell": [41, 6], "turns": 0 },
+              { "id": "HS", "cell": [51, 6], "turns": 0 },
+              { "id": "WT", "cell": [41, 15], "turns": 0 },
+              { "id": "WT", "cell": [51, 15], "turns": 0 },
+              { "id": "WL", "cell": [40, 17], "turns": 0 },
+              { "id": "WL", "cell": [41, 17], "turns": 0 },
+              { "id": "WL", "cell": [42, 17], "turns": 0 },
+              { "id": "WL", "cell": [43, 17], "turns": 0 },
+              { "id": "GT", "cell": [44, 17], "turns": 0 },
+              { "id": "WL", "cell": [45, 17], "turns": 0 },
+              { "id": "WL", "cell": [46, 17], "turns": 0 },
+              { "id": "WL", "cell": [47, 17], "turns": 0 },
+              { "id": "GT", "cell": [48, 17], "turns": 0 },
+              { "id": "WL", "cell": [49, 17], "turns": 0 },
+              { "id": "WL", "cell": [50, 17], "turns": 0 },
+              { "id": "WL", "cell": [51, 17], "turns": 0 },
+              { "id": "WL", "cell": [52, 17], "turns": 0 }
+            ],
+            "preplaced_units": [
+              { "kind": "infantry", "cell": [43, 14], "tier": 3, "hold": true },
+              { "kind": "infantry", "cell": [45, 14], "tier": 3, "hold": true },
+              { "kind": "infantry", "cell": [48, 14], "tier": 3, "hold": true },
+              { "kind": "ranged", "cell": [42, 15], "tier": 3, "hold": true },
+              { "kind": "ranged", "cell": [50, 15], "tier": 3, "hold": true },
+              { "kind": "cavalry", "cell": [46, 13], "tier": 3, "hold": false },
+              { "kind": "cavalry", "cell": [49, 13], "tier": 3, "hold": false }
+            ]
+          },
+          "jade_setup": { "mode": "default" },
+          "wave_schedule": {},
+          "objectives": [
+            { "id": "siege_shop", "text": "Construct a Siege Workshop", "type": "buildings", "building": "SG", "goal": 1, "required": true },
+            { "id": "destroy_citadel", "text": "Destroy the Dragon Citadel", "type": "destroy_tagged", "tag": "citadel", "goal": 1, "required": true }
+          ],
+          "defeat_conditions": [
+            { "type": "tc_lost" }
+          ],
+          "dispatches": [
+            { "trigger": "at_time", "sec": 4, "speaker": "Commander Valerius", "text": "Infantry alone will bleed against their watchtowers. Build a Siege Workshop and cross in force.", "focus_tag": "citadel" },
+            { "trigger": "on_objective", "objective_id": "siege_shop", "speaker": "Master Engineer", "text": "Siege Workshop ready! Escort our siege train across the eastern or western ford.", "focus_tag": "citadel" }
+          ]
+        },
+        {
+          "id": "eu_ch5",
+          "number": 5,
+          "archetype": "imperial_clash",
+          "archetype_label": "Grand Imperial Clash",
+          "title": "Crown of the Eastern Sea",
+          "map_path": "res://maps/campaign/eu_ch5_imperial.rtsmap",
+          "briefing": "The main Chinese Imperial army stands across the coastal plain. Advance through all Ages, contest the central goldfields, and shatter the Imperial stronghold to claim mastery of the frontier.",
+          "player": {
+            "start_age": 2,
+            "age_cap": 5,
+            "start_resources": { "food": 550, "wood": 600, "stone": 350, "gold": 350, "jade": 75 }
+          },
+          "enemy": {
+            "settlement": "chinese",
+            "sigil": "sigil_cn_dragon",
+            "color": [0.14, 0.48, 0.34],
+            "ai_mode": "human",
+            "style": "aggressive",
+            "start_age": 2,
+            "age_cap": 5,
+            "start_resources": { "food": 550, "wood": 600, "stone": 350, "gold": 350, "jade": 75 },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": { "mode": "default" },
+          "wave_schedule": {},
+          "objectives": [
+            { "id": "reach_age4", "text": "Advance to Industrial Age (Optional)", "type": "age", "goal": 4, "required": false },
+            { "id": "conquest", "text": "Defeat the Chinese Imperial Stronghold", "type": "enemy_defeated", "goal": 1, "required": true }
+          ],
+          "defeat_conditions": [
+            { "type": "tc_lost" }
+          ],
+          "dispatches": [
+            { "trigger": "at_time", "sec": 5, "speaker": "Commander Valerius", "text": "Secure our crossings early and push toward the Imperial Age—their counter-offensives will be relentless.", "focus_tag": "player_tc" },
+            { "trigger": "on_age", "age": 4, "speaker": "Expedition Ledger", "text": "Industrial artillery unlocked. Coordinate heavy cannon with cavalry flanks.", "focus_tag": "player_tc" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "steppe",
+      "title": "The Endless Horde",
+      "subtitle": "Unite the clans and ride to the eastern sea",
+      "settlement": "steppe",
+      "default_sigil": "sigil_st_horse",
+      "default_color": [
+        0.62,
+        0.42,
+        0.16
+      ],
+      "general_name": "Khan Temujar",
+      "chapters": [
+        {
+          "id": "st_ch1",
+          "number": 1,
+          "archetype": "frontier_consolidation",
+          "archetype_label": "Frontier Consolidation",
+          "title": "Riders of the Open Sky",
+          "map_path": "res://maps/campaign/st_ch1_frontier.rtsmap",
+          "briefing": "Our clan has pitched its gers on the summer pastures, but a rival clan raids our herds from the eastern ridge. Gather timber, raise a Barracks, muster spearmen and break their camp.",
+          "player": {
+            "start_age": 1,
+            "age_cap": 2,
+            "start_resources": {
+              "food": 350,
+              "wood": 400,
+              "stone": 200,
+              "gold": 120,
+              "jade": 0
+            }
+          },
+          "enemy": {
+            "settlement": "steppe",
+            "sigil": "sigil_st_wolf",
+            "color": [
+              0.2,
+              0.18,
+              0.16
+            ],
+            "ai_mode": "human",
+            "style": "rush",
+            "start_age": 1,
+            "age_cap": 2,
+            "start_resources": {
+              "food": 260,
+              "wood": 320,
+              "stone": 120,
+              "gold": 80,
+              "jade": 0
+            },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": {
+            "mode": "default"
+          },
+          "wave_schedule": {},
+          "objectives": [
+            {
+              "id": "wood",
+              "text": "Gather 300 Wood",
+              "type": "gathered",
+              "resource": "wood",
+              "goal": 300,
+              "required": true
+            },
+            {
+              "id": "barracks",
+              "text": "Construct a Barracks",
+              "type": "buildings",
+              "building": "BA",
+              "goal": 1,
+              "required": true
+            },
+            {
+              "id": "halberds",
+              "text": "Muster 6 Infantry",
+              "type": "units",
+              "unit": "infantry",
+              "goal": 6,
+              "required": true
+            },
+            {
+              "id": "defeat_warlord",
+              "text": "Destroy the Northern Stronghold",
+              "type": "enemy_defeated",
+              "goal": 1,
+              "required": true
+            }
+          ],
+          "defeat_conditions": [
+            {
+              "type": "tc_lost"
+            }
+          ],
+          "dispatches": [
+            {
+              "trigger": "at_time",
+              "sec": 4,
+              "speaker": "Khan Temujar",
+              "text": "The grass is good and the herds are fat. Fell timber, raise a Barracks, and drive the raiders from our pastures.",
+              "focus_tag": "player_tc"
+            },
+            {
+              "trigger": "at_time",
+              "sec": 75,
+              "speaker": "Outrider",
+              "text": "Grey Wolf riders on the eastern ridge! Ready spears before they reach the herds.",
+              "focus_tag": "enemy_tc"
+            }
+          ]
+        },
+        {
+          "id": "st_ch2",
+          "number": 2,
+          "archetype": "timed_defense",
+          "archetype_label": "Timed Defense",
+          "title": "Hold the Winter Camp",
+          "map_path": "res://maps/campaign/st_ch2_defense.rtsmap",
+          "briefing": "Winter is closing in and a Qin border army marches on our winter camp. Raise defenses and hold until the snows close the passes.",
+          "player": {
+            "start_age": 2,
+            "age_cap": 3,
+            "start_resources": {
+              "food": 450,
+              "wood": 600,
+              "stone": 450,
+              "gold": 250,
+              "jade": 25
+            }
+          },
+          "enemy": {
+            "settlement": "chinese",
+            "sigil": "sigil_cn_qin",
+            "color": [
+              0.12,
+              0.32,
+              0.22
+            ],
+            "ai_mode": "off",
+            "style": "aggressive",
+            "start_age": 2,
+            "age_cap": 3,
+            "start_resources": {
+              "food": 0,
+              "wood": 0,
+              "stone": 0,
+              "gold": 0,
+              "jade": 0
+            },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": {
+            "mode": "default"
+          },
+          "wave_schedule": {
+            "ignore_camp_destruction": true,
+            "first_wave": 55,
+            "interval": 75,
+            "base": 4,
+            "per_wave": 2,
+            "per_age": 1,
+            "max_wave": 14,
+            "waves_per_age": 2,
+            "off_map_spawns": [
+              [
+                7,
+                3
+              ],
+              [
+                39,
+                3
+              ]
+            ]
+          },
+          "objectives": [
+            {
+              "id": "towers",
+              "text": "Build 2 Watch Towers",
+              "type": "buildings",
+              "building": "WT",
+              "goal": 2,
+              "required": true
+            },
+            {
+              "id": "survive",
+              "text": "Hold the Pass until Relief Arrives",
+              "type": "survive_time",
+              "goal": 360,
+              "required": true
+            }
+          ],
+          "defeat_conditions": [
+            {
+              "type": "tc_lost"
+            }
+          ],
+          "dispatches": [
+            {
+              "trigger": "at_time",
+              "sec": 4,
+              "speaker": "Khan Temujar",
+              "text": "The Qin come for our winter grazing. Wall the camp, man the towers, and hold until the snows.",
+              "focus_tag": "player_tc"
+            },
+            {
+              "trigger": "at_time",
+              "sec": 60,
+              "speaker": "Outrider",
+              "text": "Qin banners in the pass! Their first column is coming.",
+              "focus_tag": "player_tc"
+            }
+          ]
+        },
+        {
+          "id": "st_ch3",
+          "number": 3,
+          "archetype": "jade_race",
+          "archetype_label": "Jade Chest Race",
+          "title": "Race for the Spirit Stones",
+          "map_path": "res://maps/campaign/st_ch3_jade_race.rtsmap",
+          "briefing": "Shamans speak of jade spirit stones scattered across the far plains. European explorers hunt them too. Ride fast, claim the jade first, and grow the horde.",
+          "player": {
+            "start_age": 2,
+            "age_cap": 4,
+            "start_resources": {
+              "food": 450,
+              "wood": 450,
+              "stone": 250,
+              "gold": 250,
+              "jade": 0
+            },
+            "preplaced_units": [
+              {
+                "kind": "scout",
+                "cell": [
+                  11,
+                  31
+                ]
+              }
+            ]
+          },
+          "enemy": {
+            "settlement": "european",
+            "sigil": "sigil_eu_eagle",
+            "color": [
+              0.15,
+              0.25,
+              0.55
+            ],
+            "ai_mode": "human",
+            "style": "balanced",
+            "start_age": 2,
+            "age_cap": 4,
+            "start_resources": {
+              "food": 400,
+              "wood": 400,
+              "stone": 200,
+              "gold": 200,
+              "jade": 0
+            },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": {
+            "mode": "fixed_and_periodic",
+            "respawn_interval_sec": 35,
+            "respawn_amount": 50,
+            "rival_caravan_interval_sec": 48,
+            "rival_caravan_amount": 25,
+            "rival_steer_delay_sec": 240,
+            "fixed_chests": [
+              {
+                "cell": [
+                  20,
+                  15
+                ],
+                "amount": 50
+              },
+              {
+                "cell": [
+                  28,
+                  13
+                ],
+                "amount": 50
+              },
+              {
+                "cell": [
+                  35,
+                  16
+                ],
+                "amount": 50
+              },
+              {
+                "cell": [
+                  16,
+                  26
+                ],
+                "amount": 50
+              },
+              {
+                "cell": [
+                  28,
+                  28
+                ],
+                "amount": 50
+              },
+              {
+                "cell": [
+                  38,
+                  26
+                ],
+                "amount": 50
+              },
+              {
+                "cell": [
+                  28,
+                  6
+                ],
+                "amount": 50
+              },
+              {
+                "cell": [
+                  28,
+                  35
+                ],
+                "amount": 50
+              },
+              {
+                "cell": [
+                  8,
+                  12
+                ],
+                "amount": 50
+              }
+            ],
+            "respawn_cells": [
+              [
+                24,
+                21
+              ],
+              [
+                32,
+                21
+              ],
+              [
+                48,
+                28
+              ],
+              [
+                14,
+                16
+              ],
+              [
+                42,
+                26
+              ],
+              [
+                22,
+                32
+              ]
+            ]
+          },
+          "wave_schedule": {},
+          "objectives": [
+            {
+              "id": "jade_goal",
+              "text": "Collect 250 Jade from Caches",
+              "type": "jade_collected",
+              "goal": 250,
+              "required": true
+            },
+            {
+              "id": "age_goal",
+              "text": "Advance to Age III",
+              "type": "age",
+              "goal": 3,
+              "required": true
+            }
+          ],
+          "defeat_conditions": [
+            {
+              "type": "tc_lost"
+            },
+            {
+              "type": "rival_jade_limit",
+              "goal": 250,
+              "reason": "The rival expedition collected 250 Jade first."
+            }
+          ],
+          "dispatches": [
+            {
+              "trigger": "at_time",
+              "sec": 4,
+              "speaker": "Khan Temujar",
+              "text": "The spirits have scattered jade across the plains. Our riders are faster than any foreigner: claim it first.",
+              "focus_tag": "player_tc"
+            },
+            {
+              "trigger": "at_time",
+              "amount": 125,
+              "speaker": "Shaman",
+              "text": "Foreign wagons are hunting the stones. Do not let them take what the sky gave us.",
+              "focus_tag": "enemy_tc",
+              "sec": 90
+            }
+          ]
+        },
+        {
+          "id": "st_ch4",
+          "number": 4,
+          "archetype": "siege_assault",
+          "archetype_label": "River Crossing & Siege Assault",
+          "title": "Breach the Iron Walls",
+          "map_path": "res://maps/campaign/st_ch4_siege.rtsmap",
+          "briefing": "A European fortress blocks the caravan road west. Build siege wagons, breach its walls and burn its keep.",
+          "player": {
+            "start_age": 3,
+            "age_cap": 4,
+            "start_resources": {
+              "food": 650,
+              "wood": 700,
+              "stone": 450,
+              "gold": 500,
+              "jade": 60
+            }
+          },
+          "enemy": {
+            "settlement": "european",
+            "sigil": "sigil_eu_tower",
+            "color": [
+              0.3,
+              0.3,
+              0.34
+            ],
+            "ai_mode": "human",
+            "style": "turtle",
+            "start_age": 3,
+            "age_cap": 4,
+            "start_resources": {
+              "food": 400,
+              "wood": 450,
+              "stone": 300,
+              "gold": 350,
+              "jade": 40
+            },
+            "preplaced_buildings": [
+              {
+                "id": "TC",
+                "cell": [
+                  46,
+                  10
+                ],
+                "turns": 0,
+                "tag": "citadel"
+              },
+              {
+                "id": "BA",
+                "cell": [
+                  41,
+                  10
+                ],
+                "turns": 0
+              },
+              {
+                "id": "AR",
+                "cell": [
+                  51,
+                  10
+                ],
+                "turns": 0
+              },
+              {
+                "id": "HS",
+                "cell": [
+                  41,
+                  6
+                ],
+                "turns": 0
+              },
+              {
+                "id": "HS",
+                "cell": [
+                  51,
+                  6
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WT",
+                "cell": [
+                  41,
+                  15
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WT",
+                "cell": [
+                  51,
+                  15
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  40,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  41,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  42,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  43,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "GT",
+                "cell": [
+                  44,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  45,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  46,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  47,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "GT",
+                "cell": [
+                  48,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  49,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  50,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  51,
+                  17
+                ],
+                "turns": 0
+              },
+              {
+                "id": "WL",
+                "cell": [
+                  52,
+                  17
+                ],
+                "turns": 0
+              }
+            ],
+            "preplaced_units": [
+              {
+                "kind": "infantry",
+                "cell": [
+                  43,
+                  14
+                ],
+                "tier": 3,
+                "hold": true
+              },
+              {
+                "kind": "infantry",
+                "cell": [
+                  45,
+                  14
+                ],
+                "tier": 3,
+                "hold": true
+              },
+              {
+                "kind": "infantry",
+                "cell": [
+                  48,
+                  14
+                ],
+                "tier": 3,
+                "hold": true
+              },
+              {
+                "kind": "ranged",
+                "cell": [
+                  42,
+                  15
+                ],
+                "tier": 3,
+                "hold": true
+              },
+              {
+                "kind": "ranged",
+                "cell": [
+                  50,
+                  15
+                ],
+                "tier": 3,
+                "hold": true
+              },
+              {
+                "kind": "cavalry",
+                "cell": [
+                  46,
+                  13
+                ],
+                "tier": 3,
+                "hold": false
+              },
+              {
+                "kind": "cavalry",
+                "cell": [
+                  49,
+                  13
+                ],
+                "tier": 3,
+                "hold": false
+              }
+            ]
+          },
+          "jade_setup": {
+            "mode": "default"
+          },
+          "wave_schedule": {},
+          "objectives": [
+            {
+              "id": "siege_shop",
+              "text": "Construct a Siege Workshop",
+              "type": "buildings",
+              "building": "SG",
+              "goal": 1,
+              "required": true
+            },
+            {
+              "id": "destroy_citadel",
+              "text": "Destroy the European River Citadel",
+              "type": "destroy_tagged",
+              "tag": "citadel",
+              "goal": 1,
+              "required": true
+            }
+          ],
+          "defeat_conditions": [
+            {
+              "type": "tc_lost"
+            }
+          ],
+          "dispatches": [
+            {
+              "trigger": "at_time",
+              "sec": 4,
+              "speaker": "Khan Temujar",
+              "text": "Stone walls do not stop the horde. Build siege wagons and break that fortress.",
+              "focus_tag": "citadel"
+            },
+            {
+              "trigger": "at_time",
+              "objective_id": "siege_shop",
+              "speaker": "Outrider",
+              "text": "Their walls are thick, but the gate is timber. Bring the rams.",
+              "focus_tag": "citadel",
+              "sec": 80
+            }
+          ]
+        },
+        {
+          "id": "st_ch5",
+          "number": 5,
+          "archetype": "imperial_clash",
+          "archetype_label": "Grand Imperial Clash",
+          "title": "The Endless Horde",
+          "map_path": "res://maps/campaign/st_ch5_imperial.rtsmap",
+          "briefing": "The Jade Imperium itself stands between the Khan and the eastern sea. Reach the Imperial Age and break the Qin at the heart of their realm.",
+          "player": {
+            "start_age": 2,
+            "age_cap": 5,
+            "start_resources": {
+              "food": 550,
+              "wood": 600,
+              "stone": 350,
+              "gold": 350,
+              "jade": 75
+            }
+          },
+          "enemy": {
+            "settlement": "chinese",
+            "sigil": "sigil_cn_dragon",
+            "color": [
+              0.62,
+              0.12,
+              0.12
+            ],
+            "ai_mode": "human",
+            "style": "aggressive",
+            "start_age": 2,
+            "age_cap": 5,
+            "start_resources": {
+              "food": 550,
+              "wood": 600,
+              "stone": 350,
+              "gold": 350,
+              "jade": 75
+            },
+            "preplaced_buildings": [],
+            "preplaced_units": []
+          },
+          "jade_setup": {
+            "mode": "default"
+          },
+          "wave_schedule": {},
+          "objectives": [
+            {
+              "id": "reach_age4",
+              "text": "Advance to Industrial Age (Optional)",
+              "type": "age",
+              "goal": 4,
+              "required": false
+            },
+            {
+              "id": "conquest",
+              "text": "Defeat the Chinese Imperial Stronghold",
+              "type": "enemy_defeated",
+              "goal": 1,
+              "required": true
+            }
+          ],
+          "defeat_conditions": [
+            {
+              "type": "tc_lost"
+            }
+          ],
+          "dispatches": [
+            {
+              "trigger": "at_time",
+              "sec": 4,
+              "speaker": "Khan Temujar",
+              "text": "Every clan rides with us now. Grow strong, then break the Qin and their Jade Throne.",
+              "focus_tag": "player_tc"
+            },
+            {
+              "trigger": "at_time",
+              "age": 4,
+              "speaker": "Shaman",
+              "text": "The sky favours the bold. Strike before their walls grow taller.",
+              "focus_tag": "player_tc",
+              "sec": 120
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

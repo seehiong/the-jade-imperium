@@ -1,0 +1,11 @@
+{
+  "_doc": "Skirmish objectives (scripts/rts/rts_objectives.gd). Each objective has an id, the text shown in the Objectives panel, a type and its parameters: gathered {resource, goal}; buildings {building, goal}; units {unit, goal}; age {goal}; raid_camp_destroyed (needs raids on the map). 'required' objectives make up the victory: when all are met the Victory dialog opens and you may keep playing. Losing your last Town Center is defeat (the Defeat dialog). Types: gathered, buildings, units, age, raid_camp_destroyed. Optional 'jade': Jade paid when the objective is met (default 20 for required, 35 for optional).",
+  "objectives": [
+    {"id": "wood", "text": "Gather Wood", "type": "gathered", "resource": "wood", "goal": 300, "required": true},
+    {"id": "farm", "text": "Build a Farm", "type": "buildings", "building": "FM", "goal": 1, "required": true},
+    {"id": "villagers", "text": "Raise Villagers", "type": "units", "unit": "villager", "goal": 6, "required": true},
+    {"id": "halberdiers", "text": "Muster Infantry", "type": "units", "unit": "infantry", "goal": 6, "required": true},
+    {"id": "age2", "text": "Reach Age II (optional)", "type": "age", "goal": 2, "required": false},
+    {"id": "raid_camp", "text": "Destroy the Raider Camp", "type": "raid_camp_destroyed", "goal": 1, "required": true, "needs": "raids"}
+  ]
+}

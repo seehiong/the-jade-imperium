@@ -1,0 +1,2996 @@
+{
+  "_doc": "Trainable units. Single source of truth for the game (RTSGame spawning, HUD). Costs per unit; train_time in seconds at x1 speed. 'look' describes how a unit is assembled on the shared rig: base model (paths under res://assets/models/), animation clips, collider [radius, height] and per-tier texture / material / socketed gear; cavalry adds a mount. RTSGame caches one material per texture + material settings, so every unit of a tier shares it.",
+  "scout": {
+    "name": "Scout",
+    "role": "Recon",
+    "cost": {
+      "food": 60,
+      "gold": 20
+    },
+    "train_time": 14,
+    "pop": 1,
+    "hp": 70,
+    "speed": 4.8,
+    "los": 16,
+    "trained_at": "TC",
+    "desc": "Fast single-tier recon footman with wide Line of Sight.",
+    "display_name": "Scout",
+    "map_token": "SC",
+    "look": {
+      "base": "troops/chinese/troop_base.glb",
+      "collider": [
+        0.42,
+        1.75
+      ],
+      "idle_clip": "idle",
+      "move_clip": "run",
+      "default_tier": 1,
+      "tiers": {
+        "1": {
+          "texture": "troops/chinese/scout_uv_map_T1.png",
+          "metallic": 0.0,
+          "roughness": 0.9,
+          "sockets": [
+            {
+              "bone": "head",
+              "model": "troops/chinese/scout_hat.glb",
+              "rot": [
+                0,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "pos": [
+                0,
+                0.08,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "tier_models": true,
+      "embed_textures": true,
+      "clips": [
+        "idle",
+        "run",
+        "attack",
+        "hit",
+        "die"
+      ],
+      "settlements": {
+        "european": {
+          "tiers": {
+            "1": {
+              "texture": "troops/european/scout_uv_map_T1.png",
+              "metallic": 0.0,
+              "roughness": 0.9,
+              "sockets": [
+                {
+                  "bone": "head",
+                  "model": "troops/european/scout_hat.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "pos": [
+                    0,
+                    0.08,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "steppe": {
+          "tiers": {
+            "1": {
+              "texture": "troops/steppe/scout_uv_map_T1.png",
+              "metallic": 0.0,
+              "roughness": 0.9,
+              "sockets": [
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/scout_hat.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "pos": [
+                    0,
+                    0.08,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "villager": {
+    "name": "Villager",
+    "role": "Economy",
+    "cost": {
+      "food": 50
+    },
+    "train_time": 12,
+    "pop": 1,
+    "hp": 50,
+    "speed": 3.0,
+    "trained_at": "TC",
+    "desc": "Gathers food, wood, stone and gold and raises new buildings.",
+    "display_name": "Villager",
+    "map_token": "VL",
+    "look": {
+      "base": "troops/chinese/troop_base.glb",
+      "collider": [
+        0.42,
+        1.75
+      ],
+      "idle_clip": "idle",
+      "move_clip": "run",
+      "default_tier": 1,
+      "tiers": {
+        "1": {
+          "texture": "troops/chinese/villager_uv_map_T1.png",
+          "metallic": 0.0,
+          "roughness": 0.92,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "tools/tool_mallet.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.85,
+                0.85,
+                0.85
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/villager_hat.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "pos": [
+                0,
+                0.08,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "tasks": {
+        "_doc": "Per task: the mainhand tool (rotation/scale of the default mainhand socket) and the work clip in troop_base.glb.",
+        "food": {
+          "tool": "tools/tool_sickle.glb",
+          "clip": "harvest"
+        },
+        "wood": {
+          "tool": "tools/tool_axe.glb",
+          "clip": "strike"
+        },
+        "stone": {
+          "tool": "tools/tool_pickaxe.glb",
+          "clip": "strike"
+        },
+        "gold": {
+          "tool": "tools/tool_pickaxe.glb",
+          "clip": "strike"
+        },
+        "build": {
+          "tool": "tools/tool_mallet.glb",
+          "clip": "build"
+        }
+      },
+      "tier_models": true,
+      "embed_textures": true,
+      "clips": [
+        "idle",
+        "run",
+        "attack",
+        "harvest",
+        "strike",
+        "build",
+        "hit",
+        "die"
+      ],
+      "settlements": {
+        "european": {
+          "tiers": {
+            "1": {
+              "texture": "troops/european/villager_uv_map_T1.png",
+              "metallic": 0.0,
+              "roughness": 0.92,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "tools/tool_mallet.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.85,
+                    0.85,
+                    0.85
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/villager_hat.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "pos": [
+                    0,
+                    0.08,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "steppe": {
+          "tiers": {
+            "1": {
+              "texture": "troops/steppe/villager_uv_map_T1.png",
+              "metallic": 0.0,
+              "roughness": 0.92,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "tools/tool_mallet.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.85,
+                    0.85,
+                    0.85
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/villager_hat.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "pos": [
+                    0,
+                    0.08,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "combat": {
+      "attack": 3,
+      "attack_time": 1.6,
+      "range": 0.8,
+      "armor": {
+        "melee": 0,
+        "pierce": 0
+      },
+      "bonus": {},
+      "vs_building": 0.5,
+      "sight": 8,
+      "flees": true
+    }
+  },
+  "infantry": {
+    "name": "Infantry",
+    "role": "Infantry",
+    "cost": {
+      "food": 60,
+      "wood": 20
+    },
+    "train_time": 15,
+    "pop": 1,
+    "hp": 120,
+    "speed": 3.4,
+    "trained_at": "BA",
+    "desc": "Imperial line infantry. +50% vs Cavalry.",
+    "display_name": "Infantry",
+    "map_token": "SW",
+    "look": {
+      "base": "troops/chinese/troop_base.glb",
+      "collider": [
+        0.42,
+        1.75
+      ],
+      "idle_clip": "idle",
+      "move_clip": "run",
+      "default_tier": 1,
+      "tiers": {
+        "1": {
+          "texture": "troops/chinese/infantry_uv_map_T1.png",
+          "metallic": 0.2,
+          "roughness": 0.78,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/halberd.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.65,
+                0.65,
+                0.65
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/infantry_helm_T1_3.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.72,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "2": {
+          "texture": "troops/chinese/infantry_uv_map_T2.png",
+          "metallic": 0.2,
+          "roughness": 0.78,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/halberd.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.65,
+                0.65,
+                0.65
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/infantry_helm_T1_3.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.72,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "3": {
+          "texture": "troops/chinese/infantry_uv_map_T3.png",
+          "metallic": 0.2,
+          "roughness": 0.78,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/halberd.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.65,
+                0.65,
+                0.65
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/infantry_helm_T4_6.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.72,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "4": {
+          "texture": "troops/chinese/infantry_uv_map_T4.png",
+          "metallic": 0.2,
+          "roughness": 0.78,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/halberd_gilded.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.65,
+                0.65,
+                0.65
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/infantry_helm_T7_10.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.72,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "5": {
+          "texture": "troops/chinese/infantry_uv_map_T5.png",
+          "metallic": 0.2,
+          "roughness": 0.78,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/halberd_gilded.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.65,
+                0.65,
+                0.65
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/infantry_helm_T7_10.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.72,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "tier_models": true,
+      "embed_textures": true,
+      "clips": [
+        "idle",
+        "run",
+        "attack",
+        "hit",
+        "die"
+      ],
+      "settlements": {
+        "european": {
+          "tiers": {
+            "1": {
+              "texture": "troops/european/infantry_uv_map_T1.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_halberd.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.65,
+                    0.65,
+                    0.65
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/infantry_helm_T1_3.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "2": {
+              "texture": "troops/european/infantry_uv_map_T2.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_halberd.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.65,
+                    0.65,
+                    0.65
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/infantry_helm_T1_3.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "3": {
+              "texture": "troops/european/infantry_uv_map_T3.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_halberd.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.65,
+                    0.65,
+                    0.65
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/infantry_helm_T4_6.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "4": {
+              "texture": "troops/european/infantry_uv_map_T4.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_halberd_gilded.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.65,
+                    0.65,
+                    0.65
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/infantry_helm_T7_10.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "5": {
+              "texture": "troops/european/infantry_uv_map_T5.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_halberd_gilded.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.65,
+                    0.65,
+                    0.65
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/infantry_helm_T7_10.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "steppe": {
+          "tiers": {
+            "1": {
+              "texture": "troops/steppe/infantry_uv_map_T1.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_spear.glb",
+                  "rot": [
+                    -30,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.65,
+                    0.65,
+                    0.65
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/infantry_helm_T1_3.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "2": {
+              "texture": "troops/steppe/infantry_uv_map_T2.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_spear.glb",
+                  "rot": [
+                    -30,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.65,
+                    0.65,
+                    0.65
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/infantry_helm_T1_3.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "3": {
+              "texture": "troops/steppe/infantry_uv_map_T3.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_glaive.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.65,
+                    0.65,
+                    0.65
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/infantry_helm_T4_6.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "4": {
+              "texture": "troops/steppe/infantry_uv_map_T4.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_glaive_gilded.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.65,
+                    0.65,
+                    0.65
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/infantry_helm_T7_10.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "5": {
+              "texture": "troops/steppe/infantry_uv_map_T5.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_glaive_gilded.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.65,
+                    0.65,
+                    0.65
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/infantry_helm_T7_10.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "combat": {
+      "attack": 10,
+      "attack_time": 1.5,
+      "range": 0.9,
+      "armor": {
+        "melee": 1,
+        "pierce": 1
+      },
+      "bonus": {
+        "cavalry": 1.5
+      },
+      "vs_building": 0.6,
+      "sight": 9
+    }
+  },
+  "cavalry": {
+    "name": "Cavalry",
+    "role": "Cavalry",
+    "cost": {
+      "food": 80,
+      "gold": 40
+    },
+    "train_time": 20,
+    "pop": 1,
+    "hp": 150,
+    "speed": 5.4,
+    "trained_at": "SB",
+    "desc": "Fast shock cavalry. +50% vs Ranged.",
+    "display_name": "Cavalry",
+    "map_token": "HR",
+    "look": {
+      "base": "troops/chinese/troop_base.glb",
+      "collider": [
+        0.65,
+        2.4
+      ],
+      "idle_clip": "idle",
+      "move_clip": "run",
+      "default_tier": 1,
+      "mount": {
+        "rider_offset": [
+          0.0,
+          0.85,
+          0.02
+        ]
+      },
+      "tiers": {
+        "1": {
+          "texture": "troops/chinese/cavalry_uv_map_T1.png",
+          "metallic": 0.3,
+          "roughness": 0.68,
+          "mount_texture": "troops/chinese/horse_uv_map_T1.png",
+          "mount_metallic": 0.2,
+          "mount_roughness": 0.75,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/spear.glb",
+              "rot": [
+                -45,
+                0,
+                0
+              ],
+              "scale": [
+                0.7,
+                0.7,
+                0.7
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/cavalry_helm_T1_3.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.75,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "2": {
+          "texture": "troops/chinese/cavalry_uv_map_T2.png",
+          "metallic": 0.3,
+          "roughness": 0.68,
+          "mount_texture": "troops/chinese/horse_uv_map_T2.png",
+          "mount_metallic": 0.2,
+          "mount_roughness": 0.75,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/spear.glb",
+              "rot": [
+                -45,
+                0,
+                0
+              ],
+              "scale": [
+                0.7,
+                0.7,
+                0.7
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/cavalry_helm_T1_3.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.75,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "3": {
+          "texture": "troops/chinese/cavalry_uv_map_T3.png",
+          "metallic": 0.3,
+          "roughness": 0.68,
+          "mount_texture": "troops/chinese/horse_uv_map_T3.png",
+          "mount_metallic": 0.2,
+          "mount_roughness": 0.75,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/spear.glb",
+              "rot": [
+                -45,
+                0,
+                0
+              ],
+              "scale": [
+                0.7,
+                0.7,
+                0.7
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/cavalry_helm_T4_6.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.75,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "4": {
+          "texture": "troops/chinese/cavalry_uv_map_T4.png",
+          "metallic": 0.3,
+          "roughness": 0.68,
+          "mount_texture": "troops/chinese/horse_uv_map_T4.png",
+          "mount_metallic": 0.2,
+          "mount_roughness": 0.75,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/spear_gilded.glb",
+              "rot": [
+                -45,
+                0,
+                0
+              ],
+              "scale": [
+                0.7,
+                0.7,
+                0.7
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/cavalry_helm_T7_10.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.75,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "5": {
+          "texture": "troops/chinese/cavalry_uv_map_T5.png",
+          "metallic": 0.3,
+          "roughness": 0.68,
+          "mount_texture": "troops/chinese/horse_uv_map_T5.png",
+          "mount_metallic": 0.2,
+          "mount_roughness": 0.75,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/spear_gilded.glb",
+              "rot": [
+                -45,
+                0,
+                0
+              ],
+              "scale": [
+                0.7,
+                0.7,
+                0.7
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/cavalry_helm_T7_10.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.75,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "attack_clip": "attack",
+      "_clips_doc": "Mounted: the rider only plays riding_idle (idle and moving), riding_attack (attack upper body, riding legs) and die; when struck only the horse plays its hit.",
+      "tier_models": true,
+      "mounted_model": true,
+      "move_ground_speed": 4.8,
+      "embed_textures": true,
+      "settlements": {
+        "european": {
+          "tiers": {
+            "1": {
+              "texture": "troops/european/cavalry_uv_map_T1.png",
+              "metallic": 0.3,
+              "roughness": 0.68,
+              "mount_texture": "troops/european/horse_uv_map_T1.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_lance.glb",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rot": [
+                    -45,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.7,
+                    0.7,
+                    0.7
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/cavalry_helm_T1_3.glb",
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ]
+                }
+              ]
+            },
+            "2": {
+              "texture": "troops/european/cavalry_uv_map_T2.png",
+              "metallic": 0.3,
+              "roughness": 0.68,
+              "mount_texture": "troops/european/horse_uv_map_T2.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_lance.glb",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rot": [
+                    -45,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.7,
+                    0.7,
+                    0.7
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/cavalry_helm_T1_3.glb",
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ]
+                }
+              ]
+            },
+            "3": {
+              "texture": "troops/european/cavalry_uv_map_T3.png",
+              "metallic": 0.3,
+              "roughness": 0.68,
+              "mount_texture": "troops/european/horse_uv_map_T3.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_lance.glb",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rot": [
+                    -45,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.7,
+                    0.7,
+                    0.7
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/cavalry_helm_T4_6.glb",
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ]
+                }
+              ]
+            },
+            "4": {
+              "texture": "troops/european/cavalry_uv_map_T4.png",
+              "metallic": 0.3,
+              "roughness": 0.68,
+              "mount_texture": "troops/european/horse_uv_map_T4.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_lance_gilded.glb",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rot": [
+                    -45,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.7,
+                    0.7,
+                    0.7
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/cavalry_helm_T7_10.glb",
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ]
+                }
+              ]
+            },
+            "5": {
+              "texture": "troops/european/cavalry_uv_map_T5.png",
+              "metallic": 0.3,
+              "roughness": 0.68,
+              "mount_texture": "troops/european/horse_uv_map_T5.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_lance_gilded.glb",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rot": [
+                    -45,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.7,
+                    0.7,
+                    0.7
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/cavalry_helm_T7_10.glb",
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "steppe": {
+          "tiers": {
+            "1": {
+              "texture": "troops/steppe/cavalry_uv_map_T1.png",
+              "metallic": 0.3,
+              "roughness": 0.68,
+              "mount_texture": "troops/steppe/horse_uv_map_T1.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_lance.glb",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rot": [
+                    -45,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.7,
+                    0.7,
+                    0.7
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/cavalry_helm_T1_3.glb",
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ]
+                }
+              ]
+            },
+            "2": {
+              "texture": "troops/steppe/cavalry_uv_map_T2.png",
+              "metallic": 0.3,
+              "roughness": 0.68,
+              "mount_texture": "troops/steppe/horse_uv_map_T2.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_lance.glb",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rot": [
+                    -45,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.7,
+                    0.7,
+                    0.7
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/cavalry_helm_T1_3.glb",
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ]
+                }
+              ]
+            },
+            "3": {
+              "texture": "troops/steppe/cavalry_uv_map_T3.png",
+              "metallic": 0.3,
+              "roughness": 0.68,
+              "mount_texture": "troops/steppe/horse_uv_map_T3.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_lance_banded.glb",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rot": [
+                    -45,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.7,
+                    0.7,
+                    0.7
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/cavalry_helm_T4_6.glb",
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ]
+                }
+              ]
+            },
+            "4": {
+              "texture": "troops/steppe/cavalry_uv_map_T4.png",
+              "metallic": 0.3,
+              "roughness": 0.68,
+              "mount_texture": "troops/steppe/horse_uv_map_T4.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_lance_gilded.glb",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rot": [
+                    -45,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.7,
+                    0.7,
+                    0.7
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/cavalry_helm_T7_10.glb",
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ]
+                }
+              ]
+            },
+            "5": {
+              "texture": "troops/steppe/cavalry_uv_map_T5.png",
+              "metallic": 0.3,
+              "roughness": 0.68,
+              "mount_texture": "troops/steppe/horse_uv_map_T5.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_lance_gilded.glb",
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "rot": [
+                    -45,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.7,
+                    0.7,
+                    0.7
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/cavalry_helm_T7_10.glb",
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ],
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "combat": {
+      "attack": 12,
+      "attack_time": 1.8,
+      "range": 1.1,
+      "armor": {
+        "melee": 2,
+        "pierce": 0
+      },
+      "bonus": {
+        "ranged": 1.5
+      },
+      "vs_building": 0.5,
+      "sight": 11
+    }
+  },
+  "ranged": {
+    "name": "Ranged",
+    "role": "Ranged",
+    "cost": {
+      "food": 40,
+      "gold": 45
+    },
+    "train_time": 18,
+    "pop": 1,
+    "hp": 90,
+    "speed": 3.3,
+    "trained_at": "AR",
+    "desc": "Imperial matchlock marksman. +50% vs Infantry; fires from range.",
+    "display_name": "Ranged",
+    "map_token": "AR",
+    "look": {
+      "base": "troops/chinese/troop_base.glb",
+      "collider": [
+        0.42,
+        1.75
+      ],
+      "idle_clip": "idle",
+      "move_clip": "run",
+      "default_tier": 1,
+      "tiers": {
+        "1": {
+          "texture": "troops/chinese/ranged_uv_map_T1.png",
+          "metallic": 0.2,
+          "roughness": 0.78,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/zhuge_crossbow.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.9,
+                0.9,
+                0.9
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/ranged_helm_T1_3.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.72,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "2": {
+          "texture": "troops/chinese/ranged_uv_map_T2.png",
+          "metallic": 0.2,
+          "roughness": 0.78,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/zhuge_crossbow.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.9,
+                0.9,
+                0.9
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/ranged_helm_T1_3.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.72,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "3": {
+          "texture": "troops/chinese/ranged_uv_map_T3.png",
+          "metallic": 0.2,
+          "roughness": 0.78,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/arquebus.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.65,
+                0.65,
+                0.65
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/ranged_helm_T4_6.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.72,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "4": {
+          "texture": "troops/chinese/ranged_uv_map_T4.png",
+          "metallic": 0.2,
+          "roughness": 0.78,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/arquebus.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.65,
+                0.65,
+                0.65
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/ranged_helm_T7_10.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.72,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        },
+        "5": {
+          "texture": "troops/chinese/ranged_uv_map_T5.png",
+          "metallic": 0.2,
+          "roughness": 0.78,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/arquebus.glb",
+              "rot": [
+                -40,
+                0,
+                0
+              ],
+              "scale": [
+                0.65,
+                0.65,
+                0.65
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "bone": "head",
+              "model": "troops/chinese/ranged_helm_T7_10.glb",
+              "rot": [
+                0,
+                180,
+                0
+              ],
+              "scale": [
+                0.95,
+                0.72,
+                0.95
+              ],
+              "pos": [
+                0,
+                0.1,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "attack_clip": "shoot",
+      "tier_models": true,
+      "embed_textures": true,
+      "clips": [
+        "idle",
+        "run",
+        "shoot",
+        "hit",
+        "die"
+      ],
+      "settlements": {
+        "european": {
+          "tiers": {
+            "1": {
+              "texture": "troops/european/ranged_uv_map_T1.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_crossbow.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/ranged_helm_T1_3.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "2": {
+              "texture": "troops/european/ranged_uv_map_T2.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_crossbow.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/ranged_helm_T1_3.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "3": {
+              "texture": "troops/european/ranged_uv_map_T3.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_crossbow.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/ranged_helm_T4_6.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "4": {
+              "texture": "troops/european/ranged_uv_map_T4.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_musket.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/ranged_helm_T7_10.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "5": {
+              "texture": "troops/european/ranged_uv_map_T5.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/eu_musket.glb",
+                  "rot": [
+                    -40,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/european/ranged_helm_T7_10.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.72,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            }
+          },
+          "clip_turns": [
+            {
+              "clips": [
+                "idle",
+                "run",
+                "hit"
+              ],
+              "bone": "mainhand",
+              "x": 110
+            }
+          ]
+        },
+        "steppe": {
+          "mounted_model": true,
+          "mount": {
+            "rider_offset": [
+              0.0,
+              0.85,
+              0.02
+            ]
+          },
+          "collider": [
+            0.65,
+            2.4
+          ],
+          "move_ground_speed": 4.8,
+          "attack_clip": "shoot",
+          "clips": [
+            "idle",
+            "run",
+            "shoot",
+            "hit",
+            "die",
+            "riding_idle",
+            "riding_attack"
+          ],
+          "clip_turns": [],
+          "_doc": "Steppe horse archer: the bowrider merged with its pony (make_cavalry_tier --kind ranged); 'shoot' = the on-foot shoot on the upper body, legs in the seat, the pony standing.",
+          "tiers": {
+            "1": {
+              "texture": "troops/steppe/ranged_uv_map_T1.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "mount_texture": "troops/steppe/bowpony_uv_map_T1.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_bow.glb",
+                  "rot": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/scout_hat.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "2": {
+              "texture": "troops/steppe/ranged_uv_map_T2.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "mount_texture": "troops/steppe/bowpony_uv_map_T2.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_bow.glb",
+                  "rot": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/scout_hat.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "3": {
+              "texture": "troops/steppe/ranged_uv_map_T3.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "mount_texture": "troops/steppe/bowpony_uv_map_T3.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_bow_banded.glb",
+                  "rot": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/infantry_helm_T4_6.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "4": {
+              "texture": "troops/steppe/ranged_uv_map_T4.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "mount_texture": "troops/steppe/bowpony_uv_map_T4.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_bow_gilded.glb",
+                  "rot": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/cavalry_helm_T7_10.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            },
+            "5": {
+              "texture": "troops/steppe/ranged_uv_map_T5.png",
+              "metallic": 0.2,
+              "roughness": 0.78,
+              "mount_texture": "troops/steppe/bowpony_uv_map_T5.png",
+              "mount_metallic": 0.2,
+              "mount_roughness": 0.75,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/st_bow_gilded.glb",
+                  "rot": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.9,
+                    0.9,
+                    0.9
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "bone": "head",
+                  "model": "troops/steppe/cavalry_helm_T7_10.glb",
+                  "rot": [
+                    0,
+                    180,
+                    0
+                  ],
+                  "scale": [
+                    0.95,
+                    0.75,
+                    0.95
+                  ],
+                  "pos": [
+                    0,
+                    0.1,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      "clip_turns": [
+        {
+          "clips": [
+            "idle",
+            "run",
+            "hit"
+          ],
+          "bone": "mainhand",
+          "x": 110
+        }
+      ]
+    },
+    "combat": {
+      "attack": 9,
+      "attack_time": 2.2,
+      "range": 7.0,
+      "damage": "pierce",
+      "armor": {
+        "melee": 0,
+        "pierce": 1
+      },
+      "bonus": {
+        "infantry": 1.5
+      },
+      "vs_building": 0.3,
+      "sight": 10
+    },
+    "settlement_stats": {
+      "_doc": "Per-settlement numbers (GameData.unit): the Steppe horse archer is mounted, so faster and frailer than the foot archers.",
+      "steppe": {
+        "speed": 4.6,
+        "hp": 75
+      }
+    }
+  },
+  "monk": {
+    "name": "Monk",
+    "role": "Infantry",
+    "cost": {
+      "food": 50,
+      "gold": 60
+    },
+    "train_time": 20,
+    "pop": 1,
+    "hp": 100,
+    "speed": 3.2,
+    "trained_at": "TP",
+    "desc": "Temple warrior-monk with the ringed khakkhara staff. Heals himself and nearby wounded allies (4 HP/s each, 7 m).",
+    "display_name": "Monk",
+    "map_token": "MO",
+    "look": {
+      "base": "troops/chinese/troop_base.glb",
+      "collider": [
+        0.42,
+        1.75
+      ],
+      "idle_clip": "idle",
+      "move_clip": "run",
+      "default_tier": 1,
+      "tiers": {
+        "1": {
+          "texture": "troops/chinese/monk_uv_map_T1.png",
+          "metallic": 0.0,
+          "roughness": 0.85,
+          "sockets": [
+            {
+              "bone": "mainhand",
+              "model": "weapons/khakkhara_staff.glb",
+              "rot": [
+                72,
+                0,
+                0
+              ],
+              "scale": [
+                0.78,
+                0.78,
+                0.78
+              ],
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      },
+      "tier_models": true,
+      "embed_textures": true,
+      "clips": [
+        "idle",
+        "run",
+        "attack",
+        "hit",
+        "die"
+      ],
+      "clip_holds": [
+        {
+          "clip": "run",
+          "from": "idle",
+          "bones": [
+            "arm_upper.R",
+            "arm_lower.R",
+            "mainhand"
+          ]
+        }
+      ],
+      "settlements": {
+        "european": {
+          "tiers": {
+            "1": {
+              "texture": "troops/european/monk_uv_map_T1.png",
+              "metallic": 0.0,
+              "roughness": 0.85,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/crosier_staff.glb",
+                  "rot": [
+                    72,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.78,
+                    0.78,
+                    0.78
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "steppe": {
+          "tiers": {
+            "1": {
+              "texture": "troops/steppe/monk_uv_map_T1.png",
+              "metallic": 0.0,
+              "roughness": 0.85,
+              "sockets": [
+                {
+                  "bone": "mainhand",
+                  "model": "weapons/shaman_staff.glb",
+                  "rot": [
+                    72,
+                    0,
+                    0
+                  ],
+                  "scale": [
+                    0.78,
+                    0.78,
+                    0.78
+                  ],
+                  "pos": [
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "combat": {
+      "attack": 7,
+      "attack_time": 1.6,
+      "range": 1.0,
+      "armor": {
+        "melee": 1,
+        "pierce": 2
+      },
+      "bonus": {},
+      "vs_building": 0.3,
+      "sight": 10
+    },
+    "heal": {
+      "rate": 4,
+      "radius": 7.0,
+      "every": 1.0,
+      "self": true
+    }
+  },
+  "siege": {
+    "name": "Siege",
+    "role": "Siege",
+    "cost": {
+      "wood": 220,
+      "gold": 120
+    },
+    "train_time": 30,
+    "pop": 2,
+    "hp": 260,
+    "speed": 1.9,
+    "trained_at": "SG",
+    "desc": "Rams, catapults, trebuchets and cannons: slow, heavy and built to breach walls. The engine follows the Workshop's level.",
+    "display_name": "Siege",
+    "map_token": "SE",
+    "look": {
+      "vehicle": true,
+      "model": "troops/chinese/siege_T%d.glb",
+      "collider": [
+        0.75,
+        1.8
+      ],
+      "default_tier": 1,
+      "tiers": {
+        "1": {},
+        "2": {},
+        "3": {},
+        "4": {},
+        "5": {}
+      },
+      "tier_names": {
+        "1": "Battering Ram",
+        "2": "Covered Ram",
+        "3": "Mangonel",
+        "4": "Lacquered Mangonel",
+        "5": "Dragon Mangonel",
+        "6": "Trebuchet",
+        "7": "Bronze Cannon",
+        "8": "Dragon Cannon",
+        "9": "Rocket Cart",
+        "10": "Jade Dragon Cannon"
+      },
+      "settlements": {
+        "european": {
+          "model": "troops/european/siege_T%d.glb",
+          "tier_names": {
+            "1": "Timber Battering Ram",
+            "2": "Covered Iron-Capped Ram",
+            "3": "Light Timber Onager",
+            "4": "Iron-Bound Mangonel",
+            "5": "Gothic Armored Mangonel",
+            "6": "Field Counterweight Trebuchet",
+            "7": "Bronze Bombard",
+            "8": "Renaissance Heavy Culverin",
+            "9": "Ribauldequin Organ Battery",
+            "10": "Imperial Sovereign Organ Battery"
+          }
+        },
+        "steppe": {
+          "model": "troops/steppe/siege_T%d.glb",
+          "tier_names": {
+            "1": "Hide-Covered Cart Ram",
+            "2": "Iron-Shod War-Wagon Ram",
+            "3": "Light Wagon Traction Trebuchet",
+            "4": "Iron-Bound Mortar Wagon",
+            "5": "Twin-Post Heavy Traction Trebuchet",
+            "6": "Great Wagon Trebuchet",
+            "7": "Bronze Bombard Cart",
+            "8": "Heavy Siege Bombard Wagon",
+            "9": "Fire-Lance Volley Wagon",
+            "10": "Imperial Gilt Volley Battery"
+          }
+        }
+      }
+    },
+    "combat": {
+      "attack": 30,
+      "attack_time": 3.0,
+      "range": 1.0,
+      "damage": "siege",
+      "armor": {
+        "melee": 4,
+        "pierce": 8
+      },
+      "bonus": {},
+      "vs_building": 4.0,
+      "sight": 16
+    },
+    "tier_combat": {
+      "1": {
+        "range": 1.0,
+        "attack": 30,
+        "attack_time": 3.0,
+        "vs_building": 4.0,
+        "hp": 260,
+        "bonus": {
+          "infantry": 0.3,
+          "cavalry": 0.3,
+          "ranged": 0.3,
+          "villager": 0.3
+        }
+      },
+      "2": {
+        "range": 11.5,
+        "attack": 35,
+        "attack_time": 4.5,
+        "vs_building": 2.5,
+        "splash_radius": 2.4,
+        "splash_falloff": 0.55,
+        "hp": 220,
+        "bonus": {
+          "infantry": 0.5,
+          "cavalry": 0.5,
+          "ranged": 0.5,
+          "villager": 0.5
+        }
+      },
+      "3": {
+        "range": 12.5,
+        "attack": 55,
+        "attack_time": 4.5,
+        "vs_building": 2.5,
+        "splash_radius": 2.4,
+        "splash_falloff": 0.55,
+        "hp": 280,
+        "bonus": {
+          "infantry": 0.5,
+          "cavalry": 0.5,
+          "ranged": 0.5,
+          "villager": 0.5
+        }
+      },
+      "4": {
+        "range": 12.5,
+        "attack": 70,
+        "attack_time": 4.0,
+        "vs_building": 2.5,
+        "splash_radius": 2.2,
+        "splash_falloff": 0.6,
+        "hp": 320,
+        "bonus": {
+          "infantry": 0.8,
+          "cavalry": 0.8,
+          "ranged": 0.8,
+          "villager": 0.8
+        }
+      },
+      "5": {
+        "range": 13.0,
+        "attack": 65,
+        "attack_time": 2.5,
+        "vs_building": 2.2,
+        "splash_radius": 3.0,
+        "splash_falloff": 0.65,
+        "hp": 420,
+        "bonus": {
+          "infantry": 1.0,
+          "cavalry": 1.0,
+          "ranged": 1.0,
+          "villager": 1.0
+        }
+      }
+    }
+  },
+  "_combat_doc": "Per unit 'combat': attack (damage per hit), attack_time (seconds between hits), range (metres beyond both bodies), damage (\"melee\" or \"pierce\": which armour it meets, melee by default), armor {melee, pierce} subtracted from each hit, bonus {class: multiplier} vs a target's role (lower case: infantry, cavalry, ranged), vs_building (multiplier on damage to buildings), sight (metres; fog of war and auto-engage), flees (runs from attackers instead of fighting back). Damage = max(1, round(attack x bonus - armour))."
+}

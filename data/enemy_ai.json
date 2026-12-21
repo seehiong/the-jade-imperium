@@ -1,0 +1,324 @@
+{
+  "_doc": "Symmetric human-like Enemy AI configuration (RTSEnemyCommander + Goldfish modules). Driven by .rtsmap headers (enemy_ai, enemy_style, enemy_difficulty, enemy_start) and Skirmish lobby overrides.",
+  "commander": {
+    "decision_interval": 3.5,
+    "heatmap_cell_size": 4.0,
+    "heatmap_half_life": 180.0,
+    "heatmap_avoid_weight": 18.0,
+    "difficulty": {
+      "easy": {
+        "label": "Easy",
+        "tick_mult": 1.6,
+        "villager_cap_mult": 0.65,
+        "counter_blend": 0.2,
+        "age_up_min_time": [0, 240, 540, 900, 1260],
+        "use_bell": false
+      },
+      "normal": {
+        "label": "Normal",
+        "tick_mult": 1.0,
+        "villager_cap_mult": 1.0,
+        "counter_blend": 0.5,
+        "age_up_min_time": [0, 150, 380, 660, 960],
+        "use_bell": true
+      },
+      "hard": {
+        "label": "Hard",
+        "tick_mult": 0.7,
+        "villager_cap_mult": 1.25,
+        "counter_blend": 0.85,
+        "age_up_min_time": [0, 110, 280, 500, 760],
+        "use_bell": true
+      }
+    },
+    "counter_matrix": {
+      "cavalry": { "infantry": 1.6, "ranged": 0.5 },
+      "infantry": { "ranged": 1.6, "cavalry": 0.6 },
+      "ranged": { "cavalry": 1.6, "infantry": 0.7 },
+      "fortified": { "siege": 2.0, "monk": 1.3 }
+    },
+    "market": { "_doc": "When the commander builds a Market outside its plan (any Age): one resource floats above float_at while another is short for the current goal. 'active' doctrines also sell surplus above sell_surplus_at.", "float_at": 500, "keep_jade": 40, "sell_surplus_at": 1400, "active_sell_surplus_at": 800 }
+  },
+  "personalities": {
+    "balanced": {
+      "label": "Balanced",
+      "target_villagers_by_age": [16, 22, 26, 28, 30],
+      "gather_ratios_by_age": {
+        "1": { "food": 0.53, "wood": 0.32, "stone": 0.08, "gold": 0.07 },
+        "2": { "food": 0.4, "wood": 0.3, "stone": 0.12, "gold": 0.18 },
+        "3": { "food": 0.35, "wood": 0.28, "stone": 0.15, "gold": 0.22 },
+        "4": { "food": 0.32, "wood": 0.26, "stone": 0.15, "gold": 0.27 },
+        "5": { "food": 0.3, "wood": 0.25, "stone": 0.15, "gold": 0.3 }
+      },
+      "buildings_by_age": {
+        "1": { "LC": 1, "MC": 1, "MI": 1, "FM": 3, "BA": 1, "WT": 1 },
+        "2": { "LC": 1, "MC": 2, "MI": 1, "FM": 5, "BA": 1, "SB": 1, "AR": 1, "MK": 1, "AC": 1, "WT": 2 },
+        "3": { "LC": 2, "MC": 2, "MI": 1, "FM": 6, "BA": 2, "SB": 1, "AR": 1, "SG": 1, "MK": 1, "AC": 1, "TP": 1, "WT": 3 },
+        "4": { "LC": 2, "MC": 2, "MI": 2, "FM": 8, "BA": 2, "SB": 2, "AR": 2, "SG": 1, "MK": 1, "AC": 1, "TP": 1, "WT": 4 },
+        "5": { "LC": 2, "MC": 2, "MI": 2, "FM": 9, "BA": 2, "SB": 2, "AR": 2, "SG": 2, "MK": 1, "AC": 1, "TP": 1, "WT": 5 }
+      },
+      "base_mix": { "infantry": 0.35, "cavalry": 0.25, "ranged": 0.25, "siege": 0.1, "monk": 0.05 },
+      "attack_min_army_by_age": [6, 8, 10, 12, 14],
+      "split_flank_ratio": 0.25,
+      "home_guard_ratio": 0.2,
+      "wall_front": false,
+      "attack_cooldown": 75.0
+    },
+    "rush": {
+      "label": "Rush",
+      "target_villagers_by_age": [13, 16, 18, 20, 22],
+      "gather_ratios_by_age": {
+        "1": { "food": 0.58, "wood": 0.27, "stone": 0.05, "gold": 0.1 },
+        "2": { "food": 0.45, "wood": 0.28, "stone": 0.07, "gold": 0.2 },
+        "3": { "food": 0.4, "wood": 0.25, "stone": 0.1, "gold": 0.25 },
+        "4": { "food": 0.38, "wood": 0.25, "stone": 0.1, "gold": 0.27 },
+        "5": { "food": 0.35, "wood": 0.25, "stone": 0.1, "gold": 0.3 }
+      },
+      "buildings_by_age": {
+        "1": { "LC": 1, "MC": 1, "FM": 2, "BA": 1, "SB": 1 },
+        "2": { "LC": 1, "MC": 1, "MI": 1, "FM": 4, "BA": 2, "SB": 1, "AR": 1, "MK": 1, "AC": 1 },
+        "3": { "LC": 1, "MC": 2, "MI": 1, "FM": 5, "BA": 2, "SB": 2, "AR": 1, "SG": 1, "MK": 1, "AC": 1, "WT": 1 },
+        "4": { "LC": 2, "MC": 2, "MI": 1, "FM": 6, "BA": 2, "SB": 2, "AR": 2, "SG": 1, "MK": 1, "AC": 1, "WT": 2 },
+        "5": { "LC": 2, "MC": 2, "MI": 1, "FM": 7, "BA": 3, "SB": 2, "AR": 2, "SG": 2, "MK": 1, "AC": 1, "WT": 2 }
+      },
+      "base_mix": { "infantry": 0.4, "cavalry": 0.4, "ranged": 0.15, "siege": 0.05, "monk": 0.0 },
+      "attack_min_army_by_age": [4, 6, 8, 10, 12],
+      "split_flank_ratio": 0.4,
+      "home_guard_ratio": 0.15,
+      "wall_front": false,
+      "attack_cooldown": 45.0
+    },
+    "aggressive": {
+      "label": "Aggressive",
+      "target_villagers_by_age": [15, 20, 24, 26, 28],
+      "gather_ratios_by_age": {
+        "1": { "food": 0.54, "wood": 0.28, "stone": 0.08, "gold": 0.1 },
+        "2": { "food": 0.4, "wood": 0.28, "stone": 0.1, "gold": 0.22 },
+        "3": { "food": 0.35, "wood": 0.25, "stone": 0.12, "gold": 0.28 },
+        "4": { "food": 0.32, "wood": 0.25, "stone": 0.13, "gold": 0.3 },
+        "5": { "food": 0.3, "wood": 0.25, "stone": 0.13, "gold": 0.32 }
+      },
+      "buildings_by_age": {
+        "1": { "LC": 1, "MC": 1, "MI": 1, "FM": 3, "BA": 1, "SB": 1, "WT": 1 },
+        "2": { "LC": 1, "MC": 2, "MI": 1, "FM": 5, "BA": 2, "SB": 1, "AR": 1, "MK": 1, "AC": 1, "WT": 1 },
+        "3": { "LC": 2, "MC": 2, "MI": 1, "FM": 6, "BA": 2, "SB": 2, "AR": 1, "SG": 1, "MK": 1, "AC": 1, "TP": 1, "WT": 2 },
+        "4": { "LC": 2, "MC": 2, "MI": 2, "FM": 7, "BA": 2, "SB": 2, "AR": 2, "SG": 2, "MK": 1, "AC": 1, "TP": 1, "WT": 3 },
+        "5": { "LC": 2, "MC": 2, "MI": 2, "FM": 8, "BA": 3, "SB": 2, "AR": 2, "SG": 2, "MK": 1, "AC": 1, "TP": 1, "WT": 3 }
+      },
+      "base_mix": { "infantry": 0.32, "cavalry": 0.33, "ranged": 0.2, "siege": 0.1, "monk": 0.05 },
+      "attack_min_army_by_age": [5, 7, 9, 11, 13],
+      "split_flank_ratio": 0.4,
+      "home_guard_ratio": 0.15,
+      "wall_front": false,
+      "attack_cooldown": 55.0
+    },
+    "defensive": {
+      "label": "Defensive",
+      "target_villagers_by_age": [16, 22, 26, 30, 32],
+      "gather_ratios_by_age": {
+        "1": { "food": 0.48, "wood": 0.27, "stone": 0.18, "gold": 0.07 },
+        "2": { "food": 0.36, "wood": 0.28, "stone": 0.2, "gold": 0.16 },
+        "3": { "food": 0.32, "wood": 0.26, "stone": 0.2, "gold": 0.22 },
+        "4": { "food": 0.3, "wood": 0.25, "stone": 0.18, "gold": 0.27 },
+        "5": { "food": 0.28, "wood": 0.24, "stone": 0.18, "gold": 0.3 }
+      },
+      "buildings_by_age": {
+        "1": { "LC": 1, "MC": 1, "MI": 1, "FM": 3, "BA": 1, "WT": 2 },
+        "2": { "LC": 1, "MC": 2, "MI": 1, "FM": 5, "BA": 1, "AR": 1, "SB": 1, "MK": 1, "AC": 1, "WT": 3 },
+        "3": { "LC": 2, "MC": 2, "MI": 1, "FM": 7, "BA": 2, "AR": 2, "SB": 1, "SG": 1, "MK": 1, "AC": 1, "TP": 1, "WT": 4 },
+        "4": { "LC": 2, "MC": 2, "MI": 2, "FM": 8, "BA": 2, "AR": 2, "SB": 1, "SG": 2, "MK": 1, "AC": 1, "TP": 1, "WT": 5 },
+        "5": { "LC": 2, "MC": 2, "MI": 2, "FM": 9, "BA": 2, "AR": 2, "SB": 2, "SG": 2, "MK": 1, "AC": 1, "TP": 1, "WT": 6 }
+      },
+      "base_mix": { "infantry": 0.35, "cavalry": 0.15, "ranged": 0.3, "siege": 0.12, "monk": 0.08 },
+      "attack_min_army_by_age": [8, 10, 12, 14, 16],
+      "split_flank_ratio": 0.2,
+      "home_guard_ratio": 0.28,
+      "wall_front": true,
+      "attack_cooldown": 95.0
+    },
+    "turtle": {
+      "label": "Turtle",
+      "target_villagers_by_age": [18, 24, 30, 34, 36],
+      "gather_ratios_by_age": {
+        "1": { "food": 0.46, "wood": 0.26, "stone": 0.22, "gold": 0.06 },
+        "2": { "food": 0.34, "wood": 0.26, "stone": 0.24, "gold": 0.16 },
+        "3": { "food": 0.3, "wood": 0.24, "stone": 0.22, "gold": 0.24 },
+        "4": { "food": 0.28, "wood": 0.22, "stone": 0.2, "gold": 0.3 },
+        "5": { "food": 0.28, "wood": 0.22, "stone": 0.18, "gold": 0.32 }
+      },
+      "buildings_by_age": {
+        "1": { "LC": 1, "MC": 1, "MI": 1, "FM": 4, "BA": 1, "WT": 2 },
+        "2": { "LC": 2, "MC": 2, "MI": 1, "FM": 6, "BA": 1, "AR": 1, "MK": 1, "AC": 1, "WT": 4 },
+        "3": { "LC": 2, "MC": 2, "MI": 2, "FM": 8, "BA": 2, "AR": 2, "SG": 1, "MK": 1, "AC": 1, "TP": 1, "WT": 5 },
+        "4": { "LC": 2, "MC": 2, "MI": 2, "FM": 9, "BA": 2, "AR": 2, "SB": 1, "SG": 2, "MK": 1, "AC": 1, "TP": 1, "WT": 6 },
+        "5": { "LC": 2, "MC": 2, "MI": 2, "FM": 10, "BA": 2, "AR": 2, "SB": 2, "SG": 3, "MK": 1, "AC": 1, "TP": 1, "WT": 7 }
+      },
+      "base_mix": { "infantry": 0.35, "cavalry": 0.08, "ranged": 0.27, "siege": 0.2, "monk": 0.1 },
+      "attack_min_army_by_age": [12, 14, 14, 16, 18],
+      "split_flank_ratio": 0.0,
+      "home_guard_ratio": 0.35,
+      "wall_front": true,
+      "attack_cooldown": 120.0
+    },
+    "boom": {
+      "label": "Boom",
+      "target_villagers_by_age": [20, 26, 32, 38, 42],
+      "gather_ratios_by_age": {
+        "1": { "food": 0.56, "wood": 0.3, "stone": 0.08, "gold": 0.06 },
+        "2": { "food": 0.42, "wood": 0.32, "stone": 0.1, "gold": 0.16 },
+        "3": { "food": 0.38, "wood": 0.28, "stone": 0.12, "gold": 0.22 },
+        "4": { "food": 0.34, "wood": 0.26, "stone": 0.12, "gold": 0.28 },
+        "5": { "food": 0.3, "wood": 0.25, "stone": 0.15, "gold": 0.3 }
+      },
+      "buildings_by_age": {
+        "1": { "LC": 1, "MC": 1, "MI": 1, "FM": 4, "BA": 1 },
+        "2": { "LC": 2, "MC": 2, "MI": 2, "FM": 7, "BA": 1, "SB": 1, "MK": 1, "AC": 1, "WT": 2 },
+        "3": { "TC": 2, "LC": 2, "MC": 2, "MI": 2, "FM": 9, "BA": 2, "SB": 2, "AR": 2, "SG": 1, "MK": 1, "AC": 1, "TP": 1, "WT": 2 },
+        "4": { "TC": 2, "LC": 2, "MC": 2, "MI": 2, "FM": 10, "BA": 3, "SB": 2, "AR": 2, "SG": 2, "MK": 1, "AC": 1, "TP": 1, "WT": 3 },
+        "5": { "TC": 2, "LC": 2, "MC": 2, "MI": 2, "FM": 10, "BA": 3, "SB": 3, "AR": 2, "SG": 2, "MK": 1, "AC": 1, "TP": 1, "WT": 4 }
+      },
+      "base_mix": { "infantry": 0.32, "cavalry": 0.28, "ranged": 0.23, "siege": 0.12, "monk": 0.05 },
+      "attack_min_army_by_age": [10, 12, 14, 16, 18],
+      "split_flank_ratio": 0.3,
+      "home_guard_ratio": 0.22,
+      "wall_front": false,
+      "attack_cooldown": 80.0
+    }
+  },
+  "doctrines": {
+    "cavalry_raider": {
+      "label": "Cavalry Raider",
+      "build_order": ["LC", "FM", "MC", "SB", "MI", "BA", "WT", "AR", "MK", "SG", "TP", "AC", "TC"],
+      "plan_overrides": {
+        "1": { "SB": 1 }
+      },
+      "mix_bias": { "cavalry": 0.14, "infantry": -0.06, "ranged": -0.05, "siege": -0.02, "monk": -0.01 },
+      "gather_bias": { "food": 0.04, "gold": 0.03, "wood": -0.04, "stone": -0.03 },
+      "flank_offset": 0.12,
+      "guard_offset": -0.03,
+      "age_up_min_army_offset": 0,
+      "villager_offset": -1,
+      "compatible_styles": ["rush", "aggressive", "balanced"]
+    },
+    "archer_skirmish": {
+      "label": "Archer Skirmish",
+      "build_order": ["LC", "FM", "MC", "AR", "MI", "BA", "WT", "SB", "MK", "SG", "TP", "AC", "TC"],
+      "plan_overrides": {
+        "1": { "AR": 1 },
+        "2": { "AR": 2 }
+      },
+      "mix_bias": { "ranged": 0.14, "infantry": 0.02, "cavalry": -0.1, "siege": -0.04, "monk": -0.02 },
+      "gather_bias": { "wood": 0.05, "gold": 0.03, "food": -0.05, "stone": -0.03 },
+      "flank_offset": 0.05,
+      "guard_offset": 0.02,
+      "age_up_min_army_offset": 0,
+      "villager_offset": 0,
+      "compatible_styles": ["balanced", "aggressive", "defensive", "rush"]
+    },
+    "infantry_tower": {
+      "label": "Infantry & Towers",
+      "build_order": ["LC", "MC", "FM", "BA", "WT", "MI", "AR", "SB", "MK", "SG", "TP", "AC", "TC"],
+      "plan_overrides": {
+        "1": { "BA": 1, "WT": 2 }
+      },
+      "mix_bias": { "infantry": 0.14, "ranged": 0.02, "cavalry": -0.12, "siege": -0.02, "monk": -0.02 },
+      "gather_bias": { "food": 0.03, "stone": 0.05, "wood": -0.03, "gold": -0.05 },
+      "flank_offset": -0.05,
+      "guard_offset": 0.05,
+      "age_up_min_army_offset": 1,
+      "villager_offset": 0,
+      "compatible_styles": ["balanced", "defensive", "turtle", "aggressive", "rush"]
+    },
+    "fast_eco": {
+      "label": "Fast Economy",
+      "build_order": ["LC", "FM", "MI", "MC", "BA", "WT", "AR", "SB", "MK", "AC", "SG", "TP", "TC"],
+      "plan_overrides": {
+        "1": { "MI": 1, "FM": 4 },
+        "2": { "FM": 6 }
+      },
+      "mix_bias": { "infantry": 0.0, "cavalry": 0.04, "ranged": 0.02, "siege": -0.04, "monk": -0.02 },
+      "gather_bias": { "food": 0.06, "wood": 0.02, "stone": -0.04, "gold": -0.04 },
+      "flank_offset": -0.04,
+      "guard_offset": 0.04,
+      "age_up_min_army_offset": -1,
+      "villager_offset": 3,
+      "compatible_styles": ["boom", "balanced", "defensive", "turtle"]
+    },
+    "fortress_siege": {
+      "label": "Fortress Siege",
+      "build_order": ["LC", "MC", "FM", "BA", "WT", "MI", "AR", "SG", "TP", "MK", "SB", "AC", "TC"],
+      "plan_overrides": {
+        "2": { "WT": 3 },
+        "3": { "SG": 1, "TP": 1 }
+      },
+      "mix_bias": { "siege": 0.1, "monk": 0.04, "ranged": 0.04, "cavalry": -0.12, "infantry": -0.06 },
+      "gather_bias": { "stone": 0.05, "gold": 0.05, "food": -0.06, "wood": -0.04 },
+      "flank_offset": -0.08,
+      "guard_offset": 0.07,
+      "age_up_min_army_offset": 1,
+      "villager_offset": 1,
+      "wall_front": true,
+      "siege_muster": true,
+      "use_attack_ground": true,
+      "preferred_wave": "siege_deathball",
+      "compatible_styles": ["turtle", "defensive", "boom", "balanced"]
+    },
+    "monk_siege_vanguard": {
+      "label": "Monk & Siege Vanguard",
+      "build_order": ["LC", "MC", "FM", "BA", "MI", "TP", "WT", "SG", "AR", "SB", "MK", "AC", "TC"],
+      "plan_overrides": {
+        "2": { "TP": 1, "BA": 2 },
+        "3": { "TP": 1, "SG": 1 }
+      },
+      "mix_bias": { "monk": 0.14, "infantry": 0.08, "siege": 0.06, "cavalry": -0.16, "ranged": -0.12 },
+      "gather_bias": { "food": 0.02, "gold": 0.07, "wood": -0.05, "stone": -0.04 },
+      "flank_offset": -0.06,
+      "guard_offset": 0.04,
+      "age_up_min_army_offset": 0,
+      "villager_offset": 0,
+      "siege_muster": true,
+      "preferred_wave": "monk_sustain_push",
+      "compatible_styles": ["balanced", "defensive", "turtle", "boom", "aggressive"]
+    },
+    "artillery_barrage": {
+      "label": "Artillery Barrage",
+      "build_order": ["LC", "MC", "FM", "BA", "AR", "MI", "SG", "WT", "TP", "MK", "SB", "AC", "TC"],
+      "plan_overrides": {
+        "2": { "AR": 1, "WT": 2 },
+        "3": { "SG": 2, "AR": 2 }
+      },
+      "mix_bias": { "siege": 0.14, "ranged": 0.08, "infantry": 0.02, "cavalry": -0.18, "monk": -0.06 },
+      "gather_bias": { "wood": 0.06, "gold": 0.06, "food": -0.08, "stone": -0.04 },
+      "flank_offset": -0.05,
+      "guard_offset": 0.05,
+      "age_up_min_army_offset": 1,
+      "villager_offset": 0,
+      "siege_muster": true,
+      "use_attack_ground": true,
+      "preferred_wave": "artillery_barrage",
+      "compatible_styles": ["balanced", "defensive", "turtle", "boom", "aggressive"]
+    },
+    "merchant_guild": {
+      "label": "Merchant Guild",
+      "build_order": ["LC", "FM", "MI", "MC", "MK", "BA", "WT", "AR", "SB", "AC", "SG", "TP", "TC"],
+      "plan_overrides": {
+        "1": { "MK": 1, "FM": 3 },
+        "2": { "FM": 5 }
+      },
+      "mix_bias": { "infantry": 0.0, "cavalry": 0.02, "ranged": 0.02, "siege": -0.02, "monk": -0.02 },
+      "gather_bias": { "food": 0.02, "wood": 0.04, "stone": -0.03, "gold": -0.03 },
+      "market": "active",
+      "villager_offset": 2,
+      "compatible_styles": ["balanced", "boom", "defensive", "turtle", "aggressive"]
+    }
+  },
+  "squad_goldfish": {
+    "tick_interval": 0.5,
+    "escort_leash_m": 5.0,
+    "critic_min_power_ratio": 0.65,
+    "eco_targets_priority": ["villager", "TC", "WT", "BA", "SB", "AR", "SG"],
+    "siege_targets_priority": ["TC", "WT", "GT", "BA", "SB", "AR", "SG", "WL"],
+    "non_essential_buildings": ["LC", "MC", "MI", "FM", "HS", "TP", "MK", "AC"],
+    "retreat_hp_ratio": { "eco_harass": 0.3, "siege_push": 0.15, "flank_attack": 0.25, "defend_base": 0.0 }
+  }
+}

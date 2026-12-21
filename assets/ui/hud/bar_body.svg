@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="56" viewBox="0 0 32 56">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc96" stop-opacity="1"/><stop offset="0.5" stop-color="#c9a057" stop-opacity="1"/><stop offset="1" stop-color="#7a5a28" stop-opacity="1"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c231a" stop-opacity="1"/><stop offset="0.45" stop-color="#18130e" stop-opacity="1"/><stop offset="1" stop-color="#0d0a07" stop-opacity="1"/></linearGradient><linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+
+<rect width="32" height="56" fill="#0b0907"/>
+<rect y="1" width="32" height="2.2" fill="url(#g)"/>
+<rect y="52.8" width="32" height="2.2" fill="url(#g)"/>
+<rect y="4" width="32" height="48" fill="url(#f)"/>
+<rect y="4" width="32" height="10" fill="url(#sheen)"/>
+<rect y="5.6" width="32" height="0.9" fill="#c9a057" fill-opacity="0.45"/>
+<rect y="49.5" width="32" height="0.9" fill="#c9a057" fill-opacity="0.45"/>
+</svg>

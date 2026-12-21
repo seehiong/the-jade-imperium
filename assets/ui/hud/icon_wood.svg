@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs><linearGradient id="bark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8733a" stop-opacity="1"/><stop offset="0.35" stop-color="#8e5226" stop-opacity="1"/><stop offset="1" stop-color="#4e2a10" stop-opacity="1"/></linearGradient><radialGradient id="end" cx="0.5" cy="0.5" r="0.5" fx="0.4" fy="0.35"><stop offset="0" stop-color="#ffdca8" stop-opacity="1"/><stop offset="0.7" stop-color="#e2a868" stop-opacity="1"/><stop offset="1" stop-color="#b87a40" stop-opacity="1"/></radialGradient></defs>
+<ellipse cx="25" cy="43.5" rx="18" ry="3" fill="#000" fill-opacity="0.35"/>
+<path d="M30 14.4 H11.432 A3.432 6.6 0 0 0 11.432 27.6 H30 Z" fill="url(#bark)" stroke="#3a1e0a" stroke-width="0.8"/>
+<path d="M13.432 18.03 H28" stroke="#4a2810" stroke-width="0.7" stroke-opacity="0.7"/>
+<path d="M16.432000000000002 23.31 H24" stroke="#4a2810" stroke-width="0.7" stroke-opacity="0.6"/>
+<path d="M12.432 15.6 H29" stroke="#d08a4c" stroke-width="0.8" stroke-opacity="0.5"/>
+<ellipse cx="30" cy="21" rx="3.432" ry="6.6" fill="url(#end)" stroke="#3a1e0a" stroke-width="0.8"/>
+<ellipse cx="30" cy="21" rx="2.12784" ry="4.092" fill="none" stroke="#b07840" stroke-width="0.7"/>
+<ellipse cx="30" cy="21" rx="0.96096" ry="1.848" fill="#a86c34"/>
+<path d="M24 26.7 H6.536 A3.536 6.8 0 0 0 6.536 40.3 H24 Z" fill="url(#bark)" stroke="#3a1e0a" stroke-width="0.8"/>
+<path d="M8.536 30.44 H22" stroke="#4a2810" stroke-width="0.7" stroke-opacity="0.7"/>
+<path d="M11.536 35.88 H18" stroke="#4a2810" stroke-width="0.7" stroke-opacity="0.6"/>
+<path d="M7.536 27.9 H23" stroke="#d08a4c" stroke-width="0.8" stroke-opacity="0.5"/>
+<ellipse cx="24" cy="33.5" rx="3.536" ry="6.8" fill="url(#end)" stroke="#3a1e0a" stroke-width="0.8"/>
+<ellipse cx="24" cy="33.5" rx="2.19232" ry="4.216" fill="none" stroke="#b07840" stroke-width="0.7"/>
+<ellipse cx="24" cy="33.5" rx="0.9900800000000001" ry="1.9040000000000001" fill="#a86c34"/>
+<path d="M40 26.7 H19.536 A3.536 6.8 0 0 0 19.536 40.3 H40 Z" fill="url(#bark)" stroke="#3a1e0a" stroke-width="0.8"/>
+<path d="M21.536 30.44 H38" stroke="#4a2810" stroke-width="0.7" stroke-opacity="0.7"/>
+<path d="M24.536 35.88 H34" stroke="#4a2810" stroke-width="0.7" stroke-opacity="0.6"/>
+<path d="M20.536 27.9 H39" stroke="#d08a4c" stroke-width="0.8" stroke-opacity="0.5"/>
+<ellipse cx="40" cy="33.5" rx="3.536" ry="6.8" fill="url(#end)" stroke="#3a1e0a" stroke-width="0.8"/>
+<ellipse cx="40" cy="33.5" rx="2.19232" ry="4.216" fill="none" stroke="#b07840" stroke-width="0.7"/>
+<ellipse cx="40" cy="33.5" rx="0.9900800000000001" ry="1.9040000000000001" fill="#a86c34"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs><radialGradient id="disc" cx="0.42" cy="0.36" r="0.7"><stop offset="0" stop-color="#7c8690" stop-opacity="1"/><stop offset="0.65" stop-color="#4c545c" stop-opacity="1"/><stop offset="1" stop-color="#262b30" stop-opacity="1"/></radialGradient><linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8dde2" stop-opacity="1"/><stop offset="0.5" stop-color="#8a929a" stop-opacity="1"/><stop offset="1" stop-color="#40464c" stop-opacity="1"/></linearGradient><radialGradient id="ray" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff4b8" stop-opacity="1"/><stop offset="0.6" stop-color="#f0c040" stop-opacity="0.95"/><stop offset="1" stop-color="#c88a10" stop-opacity="0.2"/></radialGradient></defs>
+<polygon points="42.85,31.81 31.81,42.85 16.19,42.85 5.15,31.81 5.15,16.19 16.19,5.15 31.81,5.15 42.85,16.19" fill="#0b0907"/>
+<polygon points="41.74,31.35 31.35,41.74 16.65,41.74 6.26,31.35 6.26,16.65 16.65,6.26 31.35,6.26 41.74,16.65" fill="url(#ring)"/>
+<polygon points="38.60,30.05 30.05,38.60 17.95,38.60 9.40,30.05 9.40,17.95 17.95,9.40 30.05,9.40 38.60,17.95" fill="#0b0907"/>
+<circle cx="24.0" cy="24.0" r="14.8" fill="url(#disc)"/>
+<circle cx="36.40" cy="24.00" r="1.25" fill="#c8ced4" stroke="#1a1e22" stroke-width="0.5"/>
+<circle cx="32.77" cy="32.77" r="1.25" fill="#c8ced4" stroke="#1a1e22" stroke-width="0.5"/>
+<circle cx="24.00" cy="36.40" r="1.25" fill="#c8ced4" stroke="#1a1e22" stroke-width="0.5"/>
+<circle cx="15.23" cy="32.77" r="1.25" fill="#c8ced4" stroke="#1a1e22" stroke-width="0.5"/>
+<circle cx="11.60" cy="24.00" r="1.25" fill="#c8ced4" stroke="#1a1e22" stroke-width="0.5"/>
+<circle cx="15.23" cy="15.23" r="1.25" fill="#c8ced4" stroke="#1a1e22" stroke-width="0.5"/>
+<circle cx="24.00" cy="11.60" r="1.25" fill="#c8ced4" stroke="#1a1e22" stroke-width="0.5"/>
+<circle cx="32.77" cy="15.23" r="1.25" fill="#c8ced4" stroke="#1a1e22" stroke-width="0.5"/>
+<path d="M14.0 16.0 A13.0 13.0 0 0 1 28.0 11.6" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="1.4" stroke-linecap="round"/>
+<g fill="#000" fill-opacity="0.55" transform="translate(0.9 1.1)"><rect x="16.17" y="18.46" width="2.57" height="11.69"/><rect x="15.00" y="18.46" width="4.91" height="1.29"/><rect x="15.00" y="28.86" width="4.91" height="1.29"/><rect x="22.71" y="18.46" width="2.57" height="11.69"/><rect x="21.55" y="18.46" width="4.91" height="1.29"/><rect x="21.55" y="28.86" width="4.91" height="1.29"/><rect x="29.26" y="18.46" width="2.57" height="11.69"/><rect x="28.09" y="18.46" width="4.91" height="1.29"/><rect x="28.09" y="28.86" width="4.91" height="1.29"/></g><g fill="#f6dc96" stroke="#2a1a08" stroke-width="0.5"><rect x="16.17" y="18.46" width="2.57" height="11.69"/><rect x="15.00" y="18.46" width="4.91" height="1.29"/><rect x="15.00" y="28.86" width="4.91" height="1.29"/><rect x="22.71" y="18.46" width="2.57" height="11.69"/><rect x="21.55" y="18.46" width="4.91" height="1.29"/><rect x="21.55" y="28.86" width="4.91" height="1.29"/><rect x="29.26" y="18.46" width="2.57" height="11.69"/><rect x="28.09" y="18.46" width="4.91" height="1.29"/><rect x="28.09" y="28.86" width="4.91" height="1.29"/></g>
+</svg>

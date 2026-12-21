@@ -1,0 +1,17 @@
+{
+  "_doc": "Thresholds for the map validator (scripts/rts/rts_map_validator.gd). 'home' means within home_radius tiles of the Town Center. age_plan lists the buildings a player typically adds on the way to each Age (cumulative, beyond the starting Town Center): with the Town Center upgrades it sets how much wood / stone / gold each Age takes. Farm food is renewable, so only the wood for farms counts.",
+  "home_radius": 12,
+  "min_start_villagers": 3,
+  "min_home": {
+    "wood": 1600,
+    "gold": 1200,
+    "stone": 800
+  },
+  "min_build_sites": 10,
+  "age_plan": {
+    "2": {"HS": 3, "FM": 4, "LC": 1, "MC": 1, "MI": 1},
+    "3": {"HS": 3, "FM": 2, "BA": 1},
+    "4": {"HS": 3, "FM": 2, "SB": 1},
+    "5": {"HS": 3}
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs><radialGradient id="disc" cx="0.42" cy="0.36" r="0.7"><stop offset="0" stop-color="#d09a5a" stop-opacity="1"/><stop offset="0.65" stop-color="#9a6430" stop-opacity="1"/><stop offset="1" stop-color="#583412" stop-opacity="1"/></radialGradient><linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc96" stop-opacity="1"/><stop offset="0.5" stop-color="#c9a057" stop-opacity="1"/><stop offset="1" stop-color="#7a5a28" stop-opacity="1"/></linearGradient><radialGradient id="ray" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff4b8" stop-opacity="1"/><stop offset="0.6" stop-color="#f0c040" stop-opacity="0.95"/><stop offset="1" stop-color="#c88a10" stop-opacity="0.2"/></radialGradient></defs>
+<polygon points="42.85,31.81 31.81,42.85 16.19,42.85 5.15,31.81 5.15,16.19 16.19,5.15 31.81,5.15 42.85,16.19" fill="#0b0907"/>
+<polygon points="41.74,31.35 31.35,41.74 16.65,41.74 6.26,31.35 6.26,16.65 16.65,6.26 31.35,6.26 41.74,16.65" fill="url(#ring)"/>
+<polygon points="38.60,30.05 30.05,38.60 17.95,38.60 9.40,30.05 9.40,17.95 17.95,9.40 30.05,9.40 38.60,17.95" fill="#0b0907"/>
+<circle cx="24.0" cy="24.0" r="14.8" fill="url(#disc)"/>
+<path d="M35.46 26.95 L37.26 28.75 L35.46 30.55 L33.66 28.75 Z" fill="#4fb38a" stroke="#0b3a2a" stroke-width="0.5"/>
+<path d="M28.75 33.66 L30.55 35.46 L28.75 37.26 L26.95 35.46 Z" fill="#4fb38a" stroke="#0b3a2a" stroke-width="0.5"/>
+<path d="M19.25 33.66 L21.05 35.46 L19.25 37.26 L17.45 35.46 Z" fill="#4fb38a" stroke="#0b3a2a" stroke-width="0.5"/>
+<path d="M12.54 26.95 L14.34 28.75 L12.54 30.55 L10.74 28.75 Z" fill="#4fb38a" stroke="#0b3a2a" stroke-width="0.5"/>
+<path d="M12.54 17.45 L14.34 19.25 L12.54 21.05 L10.74 19.25 Z" fill="#4fb38a" stroke="#0b3a2a" stroke-width="0.5"/>
+<path d="M19.25 10.74 L21.05 12.54 L19.25 14.34 L17.45 12.54 Z" fill="#4fb38a" stroke="#0b3a2a" stroke-width="0.5"/>
+<path d="M28.75 10.74 L30.55 12.54 L28.75 14.34 L26.95 12.54 Z" fill="#4fb38a" stroke="#0b3a2a" stroke-width="0.5"/>
+<path d="M35.46 17.45 L37.26 19.25 L35.46 21.05 L33.66 19.25 Z" fill="#4fb38a" stroke="#0b3a2a" stroke-width="0.5"/>
+<path d="M14.0 16.0 A13.0 13.0 0 0 1 28.0 11.6" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="1.4" stroke-linecap="round"/>
+<g fill="#000" fill-opacity="0.55" transform="translate(0.9 1.1)"><rect x="16.27" y="17.96" width="2.79" height="12.68"/><rect x="15.00" y="17.96" width="5.32" height="1.39"/><rect x="15.00" y="29.24" width="5.32" height="1.39"/><polygon points="22.10,17.96 25.45,17.96 27.55,26.84 30.49,17.96 33.00,17.96 28.53,30.64 26.57,30.64"/><rect x="21.26" y="17.96" width="6.14" height="1.39"/><rect x="28.54" y="17.96" width="6.14" height="1.39"/></g><g fill="#fff4d0" stroke="#2a1a08" stroke-width="0.5"><rect x="16.27" y="17.96" width="2.79" height="12.68"/><rect x="15.00" y="17.96" width="5.32" height="1.39"/><rect x="15.00" y="29.24" width="5.32" height="1.39"/><polygon points="22.10,17.96 25.45,17.96 27.55,26.84 30.49,17.96 33.00,17.96 28.53,30.64 26.57,30.64"/><rect x="21.26" y="17.96" width="6.14" height="1.39"/><rect x="28.54" y="17.96" width="6.14" height="1.39"/></g>
+</svg>

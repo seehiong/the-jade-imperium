@@ -1,0 +1,67 @@
+{
+  "_doc": "Scripted raids (scripts/rts/rts_raids.gd): enemy waves from a Raider Camp at the map edge farthest from the player's Town Center. The camp appears camp_warning seconds before the first wave; waves follow every interval seconds (+/- interval_jitter). The raiders' Age rises every waves_per_age waves (waves 1-3 Age I, 4-6 Age II, ...), up to Age V. Wave size = base + per_wave x (wave - 1) + per_age x (raider age - 1), at most max_wave, split by age_mix[age] (weights; whole shares first, the rest drawn at random). Troops come at tier_by_age[age] (siege at siege_tier_by_age[age]; capped to the unit's own tiers). Raiders go for the Town Center: they fight units they can reach, ignore towers and walls they cannot, and when the Town Center is walled in the whole wave breaks through one breach (gates and weakened sections first, short detours, away from towers). Destroying the camp ends the raids.",
+  "first_wave": 240,
+  "interval": 180,
+  "interval_jitter": 0.15,
+  "camp_warning": 60,
+  "camp_building": "BA",
+  "camp_hp": 900,
+  "base": 3,
+  "per_wave": 1,
+  "per_age": 2,
+  "max_wave": 14,
+  "waves_per_age": 3,
+  "age_mix": {
+    "1": {
+      "infantry": 0.65,
+      "cavalry": 0.35
+    },
+    "2": {
+      "infantry": 0.45,
+      "cavalry": 0.25,
+      "ranged": 0.15,
+      "siege": 0.1,
+      "monk": 0.05
+    },
+    "3": {
+      "infantry": 0.4,
+      "cavalry": 0.25,
+      "ranged": 0.2,
+      "siege": 0.1,
+      "monk": 0.05
+    },
+    "4": {
+      "infantry": 0.35,
+      "cavalry": 0.25,
+      "ranged": 0.25,
+      "siege": 0.1,
+      "monk": 0.05
+    },
+    "5": {
+      "infantry": 0.3,
+      "cavalry": 0.25,
+      "ranged": 0.3,
+      "siege": 0.1,
+      "monk": 0.05
+    }
+  },
+  "tier_by_age": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5
+  },
+  "siege_tier_by_age": {
+    "2": 1,
+    "3": 2,
+    "4": 4,
+    "5": 5
+  },
+  "breach": {
+    "_doc": "Breach score (lowest wins): metres of detour (wave -> section -> Town Center) + damage_weight x the section's HP fraction + tower_penalty per tower covering it - gate_bonus for a gate.",
+    "damage_weight": 6.0,
+    "tower_penalty": 20.0,
+    "gate_bonus": 4.0
+  }
+}

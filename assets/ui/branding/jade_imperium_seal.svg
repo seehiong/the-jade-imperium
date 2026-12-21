@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="480 10 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">The Jade Imperium seal</title>
+  <desc id="desc">Imperial seal with a jade mountain and gate, framed in antique gold, above the title The Jade Imperium.</desc>
+  <defs>
+    <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9be0a8"/><stop offset=".48" stop-color="#287e58"/><stop offset="1" stop-color="#0d382d"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe7a2"/><stop offset=".45" stop-color="#c3913c"/><stop offset="1" stop-color="#80511e"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur in="SourceAlpha" stdDeviation="4"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".65"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g transform="translate(600 130)" filter="url(#shadow)">
+    <circle r="88" fill="#17140f" stroke="url(#gold)" stroke-width="7"/>
+    <circle r="76" fill="none" stroke="#e6bd6e" stroke-width="1.5"/>
+    <path d="M-58 38 0-47 20-17 37-38 62 38Z" fill="url(#jade)" stroke="#e1bf72" stroke-width="2"/>
+    <path d="m-58 38 34-39 24 16 20-25 42 48" fill="none" stroke="#c9edbd" stroke-width="2" opacity=".8"/>
+    <path d="M-23 38V13l23-18 23 18v25M-34 13 0-14l34 27M-14 38V19H14v19" fill="#17140f" stroke="url(#gold)" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-105 0h20M85 0h20M0-108v20M0 88v20" stroke="url(#gold)" stroke-width="3"/>
+  </g>
+</svg>

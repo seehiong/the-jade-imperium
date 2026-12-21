@@ -1,0 +1,15 @@
+# Godot 4
+.godot/
+*.translation
+# export_presets.cfg is committed; code signing is disabled.
+
+# Build & local scratch
+build/
+scratch/
+logs/
+release_local_backup/
+.qwen/
+*.tmp
+*.bak
+__pycache__/
+~*.dll

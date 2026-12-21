@@ -1,0 +1,697 @@
+{
+  "_doc": "Phase 1 and 2 buildings. Single source of truth for the game (BuildingData catalog, building HP, levels, train / research / upgrade queue, selection panel). Values are Level 1. Buildings have 2 levels per Age (10 in total): Age = ceil(level / 2). See 'levels' for upgrade costs, times and HP growth. Commands fill the selection panel's 3 x 3 grid in order. 'drop_off' lists the resources a building accepts; villagers gathering wood, stone or gold carry up to carry_capacity and walk it to the nearest finished drop-off.",
+  "order": [
+    "TC",
+    "HS",
+    "FM",
+    "MI",
+    "LC",
+    "MC",
+    "BA",
+    "SB",
+    "AR",
+    "SG",
+    "WT",
+    "WL",
+    "GT",
+    "MK",
+    "AC",
+    "TP"
+  ],
+  "buildings": {
+    "TC": {
+      "name": "Town Center",
+      "category": "Economy",
+      "footprint": [
+        3,
+        3
+      ],
+      "cost": {
+        "wood": 300,
+        "food": 200,
+        "stone": 200
+      },
+      "build_time": 30,
+      "hp": 1800,
+      "pop_bonus": 10,
+      "models": [
+        "town_center_age1.glb",
+        "town_center_age2.glb",
+        "town_center_age3.glb",
+        "town_center_age4.glb",
+        "town_center_age5.glb"
+      ],
+      "desc": "Heart of the settlement: trains Villagers, accepts every resource and advances the Age.",
+      "provides": [
+        "+10 Population cap",
+        "Drop-off for Food, Wood, Stone and Gold",
+        "Age advancement (Town Center Lv 2n-1 -> Age n)",
+        "Sheltering villagers fire arrows within 10.5 m (up to 5 arrows)"
+      ],
+      "garrison_attack": {
+        "range": 10.5,
+        "attack_time": 1.6,
+        "damage_per_villager": 4,
+        "max_arrows": 5
+      },
+      "commands": [
+        "train:villager",
+        "train:scout",
+        "research:wheelbarrow",
+        "research:loom",
+        "research:corvee_labor",
+        "research:imperial_census",
+        "upgrade",
+        "repair",
+        "delete"
+      ],
+      "drop_off": [
+        "food",
+        "wood",
+        "stone",
+        "gold"
+      ]
+    },
+    "HS": {
+      "name": "House",
+      "category": "Economy",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 80
+      },
+      "build_time": 12,
+      "hp": 600,
+      "pop_bonus": 10,
+      "models": [
+        "house_age1.glb",
+        "house_age2.glb",
+        "house_age3.glb",
+        "house_age4.glb",
+        "house_age5.glb"
+      ],
+      "desc": "Shelters the imperial households.",
+      "provides": [
+        "+10 Population cap (+2 per level)"
+      ],
+      "commands": [
+        "research:census",
+        "upgrade",
+        "repair",
+        "delete"
+      ]
+    },
+    "FM": {
+      "name": "Farm",
+      "category": "Economy",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 50
+      },
+      "build_time": 10,
+      "hp": 500,
+      "pop_bonus": 0,
+      "models": [
+        "farm_age1.glb",
+        "farm_age2.glb",
+        "farm_age3.glb",
+        "farm_age4.glb",
+        "farm_age5.glb"
+      ],
+      "desc": "Irrigated paddy fields: the renewable food source.",
+      "provides": [
+        "Renewable Food field: 350 Food per harvest (+100 per level), up to 4 farmers",
+        "+10% Food gather rate per level"
+      ],
+      "commands": [
+        "replant",
+        "auto_replant",
+        "upgrade",
+        "repair",
+        "delete"
+      ],
+      "farm": {
+        "yield": 350,
+        "yield_per_level": 100,
+        "max_farmers": 4,
+        "replant_cost": {
+          "wood": 30
+        },
+        "seed_time": 0,
+        "grow_time": 0,
+        "_rule": "A ripe field holds yield + yield_per_level x (level - 1) Food. Up to max_farmers villagers harvest it at once; the wheat strips disappear as it empties. Empty fields go fallow; with auto-replant on (default) and replant_cost affordable, the field instantly reseeds for replant_cost so farmers never stop harvesting."
+      }
+    },
+    "MI": {
+      "name": "Mill",
+      "category": "Economy",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 100
+      },
+      "build_time": 12,
+      "hp": 600,
+      "pop_bonus": 0,
+      "models": [
+        "mill_age1.glb",
+        "mill_age2.glb",
+        "mill_age3.glb",
+        "mill_age4.glb",
+        "mill_age5.glb"
+      ],
+      "desc": "Granary and millstone: farmers bring their harvest here.",
+      "provides": [
+        "Drop-off for Food",
+        "Build next to Farms to shorten the farmers' trips"
+      ],
+      "commands": [
+        "research:irrigation",
+        "research:crop_rotation",
+        "upgrade",
+        "repair",
+        "delete"
+      ],
+      "drop_off": [
+        "food"
+      ]
+    },
+    "LC": {
+      "name": "Lumber Camp",
+      "category": "Economy",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 100
+      },
+      "build_time": 12,
+      "hp": 650,
+      "pop_bonus": 0,
+      "models": [
+        "lumber_camp_age1.glb",
+        "lumber_camp_age2.glb",
+        "lumber_camp_age3.glb",
+        "lumber_camp_age4.glb",
+        "lumber_camp_age5.glb"
+      ],
+      "desc": "Timber shed near the forest edge.",
+      "provides": [
+        "Drop-off for Wood",
+        "+8% chopping speed per level"
+      ],
+      "commands": [
+        "research:sharpened_axes",
+        "research:bow_saw",
+        "upgrade",
+        "repair",
+        "delete"
+      ],
+      "drop_off": [
+        "wood"
+      ]
+    },
+    "MC": {
+      "name": "Mining Camp",
+      "category": "Economy",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 100
+      },
+      "build_time": 14,
+      "hp": 700,
+      "pop_bonus": 0,
+      "models": [
+        "mining_camp_age1.glb",
+        "mining_camp_age2.glb",
+        "mining_camp_age3.glb",
+        "mining_camp_age4.glb",
+        "mining_camp_age5.glb"
+      ],
+      "desc": "Hoist and ore carts beside the stone and gold seams.",
+      "provides": [
+        "Drop-off for Stone and Gold",
+        "+8% mining speed per level"
+      ],
+      "commands": [
+        "research:iron_picks",
+        "research:shaft_mining",
+        "upgrade",
+        "repair",
+        "delete"
+      ],
+      "drop_off": [
+        "stone",
+        "gold"
+      ]
+    },
+    "BA": {
+      "name": "Barracks",
+      "category": "Military",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 150,
+        "stone": 100
+      },
+      "build_time": 18,
+      "hp": 1100,
+      "pop_bonus": 0,
+      "models": [
+        "barracks_age1.glb",
+        "barracks_age2.glb",
+        "barracks_age3.glb",
+        "barracks_age4.glb",
+        "barracks_age5.glb"
+      ],
+      "desc": "Drill yard of the imperial foot soldiers.",
+      "provides": [
+        "Trains Infantry up to Tier T(level)"
+      ],
+      "commands": [
+        "train:infantry",
+        "research:spear_drill",
+        "research:quilted_armour",
+        "research:halberd_mastery",
+        "research:imperial_guard_doctrine",
+        "research:dragon_phalanx",
+        "upgrade",
+        "repair",
+        "delete"
+      ]
+    },
+    "SB": {
+      "name": "Stable",
+      "category": "Military",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 200,
+        "stone": 150
+      },
+      "build_time": 20,
+      "hp": 1100,
+      "pop_bonus": 0,
+      "models": [
+        "stable_age1.glb",
+        "stable_age2.glb",
+        "stable_age3.glb",
+        "stable_age4.glb",
+        "stable_age5.glb"
+      ],
+      "desc": "Open stalls for the cavalry's warhorses.",
+      "provides": [
+        "Trains Cavalry up to Tier T(level)"
+      ],
+      "commands": [
+        "train:cavalry",
+        "research:scout_saddles",
+        "research:horse_husbandry",
+        "research:horse_barding",
+        "research:cataphract_armor",
+        "upgrade",
+        "repair",
+        "delete"
+      ]
+    },
+    "AR": {
+      "name": "Archery Range",
+      "category": "Military",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 150,
+        "stone": 100
+      },
+      "build_time": 18,
+      "hp": 1100,
+      "pop_bonus": 0,
+      "models": [
+        "archery_range_age1.glb",
+        "archery_range_age2.glb",
+        "archery_range_age3.glb",
+        "archery_range_age4.glb",
+        "archery_range_age5.glb"
+      ],
+      "desc": "Butts and racks where the imperial marksmen train.",
+      "provides": [
+        "Trains Ranged up to Tier T(level)"
+      ],
+      "commands": [
+        "research:fletching",
+        "research:bodkin_arrows",
+        "research:padded_archer_armor",
+        "research:thumb_ring",
+        "train:ranged",
+        "upgrade",
+        "repair",
+        "delete"
+      ]
+    },
+    "SG": {
+      "name": "Siege Workshop",
+      "category": "Military",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 200,
+        "stone": 200
+      },
+      "build_time": 24,
+      "hp": 1200,
+      "pop_bonus": 0,
+      "models": [
+        "siege_workshop_age1.glb",
+        "siege_workshop_age2.glb",
+        "siege_workshop_age3.glb",
+        "siege_workshop_age4.glb",
+        "siege_workshop_age5.glb"
+      ],
+      "desc": "Carpentry yard and foundry for siege engines.",
+      "provides": [
+        "Trains Siege Engines: the engine follows the Workshop's level (Lv1 Ram ... Lv5 Jade Dragon Cannon)"
+      ],
+      "commands": [
+        "research:siege_engineers",
+        "research:reinforced_carriages",
+        "research:gunpowder_casting",
+        "train:siege",
+        "upgrade",
+        "repair",
+        "delete"
+      ]
+    },
+    "WT": {
+      "name": "Watch Tower",
+      "category": "Defense",
+      "footprint": [
+        1,
+        1
+      ],
+      "cost": {
+        "wood": 100,
+        "stone": 50
+      },
+      "build_time": 15,
+      "hp": 400,
+      "pop_bonus": 0,
+      "limit": 0,
+      "min_spacing": 5,
+      "models": [
+        "watch_tower_age1.glb",
+        "watch_tower_age2.glb",
+        "watch_tower_age3.glb",
+        "watch_tower_age4.glb",
+        "watch_tower_age5.glb"
+      ],
+      "desc": "A lookout that looses arrows at enemies in range.",
+      "provides": [
+        "Shoots enemies within 10 m (8 pierce damage every 2 s, +1 per level)",
+        "Garrison 4 (5 from Age III): Villagers, Ranged, Scouts, Monks",
+        "+1 arrow (60% damage) and +2 m sight (up to +6) per unit inside",
+        "Minimum spacing: 5 tiles from other Watch Towers"
+      ],
+      "commands": [
+        "research:murder_holes",
+        "research:masonry",
+        "research:tower_crossbows",
+        "research:fortified_walls",
+        "ungarrison",
+        "upgrade",
+        "repair",
+        "delete"
+      ],
+      "tower": {
+        "_doc": "Fires all round (360 degrees; the model's gun turns to its target). range and min_range are metres from the tower's centre: enemies closer than min_range stand in the blind spot at its foot, where neither the gun nor garrisoned archers can hit them (AoE II style; a future research can lower it to 0).",
+        "attack": 8,
+        "attack_per_level": 1,
+        "attack_time": 2.0,
+        "range": 10.0,
+        "min_range": 2.5
+      },
+      "sight": 16,
+      "garrison": {
+        "capacity": 4,
+        "capacity_age3": 5,
+        "units": [
+          "villager",
+          "ranged",
+          "scout",
+          "monk"
+        ],
+        "arrow_damage": 0.6,
+        "sight_per_unit": 2,
+        "sight_max": 6
+      }
+    },
+    "WL": {
+      "name": "Wall",
+      "category": "Defense",
+      "footprint": [
+        1,
+        1
+      ],
+      "cost": {
+        "stone": 25
+      },
+      "build_time": 4,
+      "hp": 200,
+      "pop_bonus": 0,
+      "limit": 0,
+      "models": [
+        "wall_post_age1.glb",
+        "wall_post_age2.glb",
+        "wall_post_age3.glb",
+        "wall_post_age4.glb",
+        "wall_post_age5.glb"
+      ],
+      "desc": "Stone wall section; neighbouring sections join up by themselves.",
+      "provides": [
+        "Blocks movement",
+        "Joins neighbouring walls and gates"
+      ],
+      "commands": [
+        "upgrade",
+        "repair",
+        "delete"
+      ],
+      "wall": true
+    },
+    "GT": {
+      "name": "Gate",
+      "category": "Defense",
+      "footprint": [
+        1,
+        1
+      ],
+      "cost": {
+        "wood": 100,
+        "stone": 100
+      },
+      "build_time": 12,
+      "hp": 500,
+      "pop_bonus": 0,
+      "limit": 0,
+      "models": [
+        "wall_gate_age1.glb",
+        "wall_gate_age2.glb",
+        "wall_gate_age3.glb",
+        "wall_gate_age4.glb",
+        "wall_gate_age5.glb"
+      ],
+      "desc": "One-tile gateway (1.7 m): opens for your own troops and siege engines, stays shut to enemies. Place it on a wall to replace that section.",
+      "provides": [
+        "Opens for your units and siege engines, blocks enemies",
+        "Joins neighbouring walls"
+      ],
+      "commands": [
+        "upgrade",
+        "repair",
+        "delete"
+      ],
+      "gate": true
+    },
+    "MK": {
+      "name": "Market",
+      "category": "Economy",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 100,
+        "stone": 100
+      },
+      "build_time": 18,
+      "hp": 900,
+      "pop_bonus": 0,
+      "models": [
+        "market_age1.glb",
+        "market_age2.glb",
+        "market_age3.glb",
+        "market_age4.glb",
+        "market_age5.glb"
+      ],
+      "desc": "Trading hall of the merchants' guild: buy and sell Food, Wood, Stone and Gold for Jade. Prices rise as you buy and fall as you sell, then drift back.",
+      "provides": [
+        "Trade (Jade)"
+      ],
+      "market": {
+        "lot": 100,
+        "base_price": {
+          "food": 20,
+          "wood": 20,
+          "stone": 26,
+          "gold": 30
+        },
+        "spread": 0.3,
+        "step": 0.05,
+        "min_mult": 0.4,
+        "max_mult": 3.0,
+        "recover_per_min": 0.06
+      },
+      "commands": [
+        "trade:food",
+        "trade:wood",
+        "trade:stone",
+        "trade:gold",
+        "research:guild_charter",
+        "research:jade_caravans",
+        "research:price_stabilization",
+        "upgrade",
+        "repair",
+        "delete"
+      ]
+    },
+    "AC": {
+      "name": "Academy",
+      "category": "Culture",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 200,
+        "gold": 200
+      },
+      "build_time": 20,
+      "hp": 900,
+      "pop_bonus": 0,
+      "models": [
+        "academy_age1.glb",
+        "academy_age2.glb",
+        "academy_age3.glb",
+        "academy_age4.glb",
+        "academy_age5.glb"
+      ],
+      "desc": "Hall of military doctrine and Wuxia study: army-wide research.",
+      "provides": [
+        "Military doctrines: faster training, logistics, Art of War"
+      ],
+      "commands": [
+        "research:drill_manuals",
+        "research:military_logistics",
+        "research:art_of_war",
+        "upgrade",
+        "repair",
+        "delete"
+      ]
+    },
+    "TP": {
+      "name": "Temple",
+      "category": "Culture",
+      "footprint": [
+        2,
+        2
+      ],
+      "cost": {
+        "wood": 150,
+        "stone": 150
+      },
+      "build_time": 20,
+      "hp": 1000,
+      "pop_bonus": 0,
+      "models": [
+        "temple_age1.glb",
+        "temple_age2.glb",
+        "temple_age3.glb",
+        "temple_age4.glb",
+        "temple_age5.glb"
+      ],
+      "desc": "Ancestor shrine and seat of the monks (relics and healers arrive in a later phase).",
+      "provides": [
+        "Trains Monks",
+        "Healing research for Monks"
+      ],
+      "commands": [
+        "research:herbal_medicine",
+        "research:monastic_discipline",
+        "research:sanctuary",
+        "train:monk",
+        "upgrade",
+        "repair",
+        "delete"
+      ]
+    }
+  },
+  "command_info": {
+    "upgrade": "Upgrade to the next level (2 per Age); the Town Center's upgrade from an even level advances the Age",
+    "repair": "Restore full HP (costs 20% of the build cost, scaled by the damage). Right-click to toggle per-building Auto-Repair, or press M for global Auto-Repair.",
+    "delete": "Demolish the building: refunds 20% of its build cost (a site under construction refunds the unbuilt share instead)",
+    "replant": "Replant the fallow field now (30 Wood, instant)",
+    "auto_replant": "Toggle automatic replanting when the field is harvested (on by default)",
+    "ungarrison": "Send every unit inside back out",
+    "trade": "Left-click: buy 100 for Jade. Right-click: sell 100 for Jade. Shift+click: exchange, paying with 100 of the resource you hold most of. Buying raises the price, selling lowers it; prices drift back over time."
+  },
+  "levels": {
+    "per_age": 1,
+    "max": 5,
+    "cost_growth": 0.7,
+    "time_growth": 0.7,
+    "hp_growth": 0.5,
+    "age_materials": {
+      "3": {
+        "stone": 0.35
+      },
+      "4": {
+        "gold": 0.35
+      }
+    },
+    "jade_from_level": 4,
+    "jade_per_level": 90,
+    "_rule": "Five levels, one per Age. Upgrade to level L costs build_cost x (1 + cost_growth (L - 1)); from Age III the cost also needs stone (35% of the base total), from Age IV gold (35%), and from level 4 Jade (90 per level above 3). Time = build_time x (1 + time_growth (L - 1)); max HP x (1 + hp_growth (L - 1)). Other buildings cannot exceed the current Age; upgrading the Town Center to level n advances to Age n."
+  },
+  "demolish_refund": 0.2,
+  "carry_capacity": 10,
+  "gather_rate": {
+    "food": 1.4,
+    "wood": 1.6,
+    "stone": 1.3,
+    "gold": 1.3,
+    "_rule": "Units per second per villager at Level 1 with no techs; gather techs (e.g. Wheelbarrow +10%) and camp levels multiply it."
+  },
+  "building_armor": {
+    "melee": 3,
+    "pierce": 10,
+    "_rule": "Every building's armour against unit attacks (after the attacker's vs_building multiplier)."
+  }
+}

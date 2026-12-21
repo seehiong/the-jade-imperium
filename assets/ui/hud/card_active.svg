@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c8" stop-opacity="1"/><stop offset="0.5" stop-color="#f6dc96" stop-opacity="1"/><stop offset="1" stop-color="#e0a838" stop-opacity="1"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241d16" stop-opacity="1"/><stop offset="0.5" stop-color="#16120d" stop-opacity="1"/><stop offset="1" stop-color="#0e0b08" stop-opacity="1"/></linearGradient><radialGradient id="glow" cx="0.5" cy="0.5" r="0.7"><stop offset="0" stop-color="#f6dc96" stop-opacity="0.38"/><stop offset="1" stop-color="#f6dc96" stop-opacity="0"/></radialGradient></defs>
+
+<rect x="0.6" y="0.6" width="46.8" height="46.8" rx="5" fill="#0b0907"/>
+<rect x="2.4" y="2.4" width="43.2" height="43.2" rx="4" fill="url(#f)" stroke="url(#g)" stroke-width="3.0"/>
+<rect x="6" y="6" width="36" height="36" rx="2.5" fill="none" stroke="#f6dc96" stroke-opacity="0.45" stroke-width="0.9"/><rect x="3.5" y="3.5" width="41" height="41" rx="3.5" fill="url(#glow)"/><path d="M3 0.3999999999999999 L5.6 3 L3 5.6 L0.3999999999999999 3 Z" fill="#fff6c8"/><path d="M45 0.3999999999999999 L47.6 3 L45 5.6 L42.4 3 Z" fill="#fff6c8"/><path d="M3 42.4 L5.6 45 L3 47.6 L0.3999999999999999 45 Z" fill="#fff6c8"/><path d="M45 42.4 L47.6 45 L45 47.6 L42.4 45 Z" fill="#fff6c8"/>
+</svg>
